@@ -1,0 +1,268 @@
+{
+ "kategori_67": [
+  {
+   "grup": "G1",
+   "n": 16,
+   "XLVIII (0.40.16)": 14,
+   "L2 (sürüm kayıtsız, aynı kod)": 14,
+   "0.40.21 tur1": 13,
+   "0.40.21 tur2": 13
+  },
+  {
+   "grup": "G2",
+   "n": 10,
+   "XLVIII (0.40.16)": 10,
+   "L2 (sürüm kayıtsız, aynı kod)": 8,
+   "0.40.21 tur1": 8,
+   "0.40.21 tur2": 9
+  },
+  {
+   "grup": "G3",
+   "n": 10,
+   "XLVIII (0.40.16)": 9,
+   "L2 (sürüm kayıtsız, aynı kod)": 10,
+   "0.40.21 tur1": 10,
+   "0.40.21 tur2": 10
+  },
+  {
+   "grup": "G4",
+   "n": 10,
+   "XLVIII (0.40.16)": 8,
+   "L2 (sürüm kayıtsız, aynı kod)": 10,
+   "0.40.21 tur1": 10,
+   "0.40.21 tur2": 10
+  },
+  {
+   "grup": "G5",
+   "n": 10,
+   "XLVIII (0.40.16)": 10,
+   "L2 (sürüm kayıtsız, aynı kod)": 10,
+   "0.40.21 tur1": 10,
+   "0.40.21 tur2": 10
+  },
+  {
+   "grup": "G6",
+   "n": 11,
+   "XLVIII (0.40.16)": 11,
+   "L2 (sürüm kayıtsız, aynı kod)": 10,
+   "0.40.21 tur1": 10,
+   "0.40.21 tur2": 11
+  },
+  {
+   "grup": "TOPLAM",
+   "n": 67,
+   "XLVIII (0.40.16)": 62,
+   "L2 (sürüm kayıtsız, aynı kod)": 62,
+   "0.40.21 tur1": 61,
+   "0.40.21 tur2": 63
+  }
+ ],
+ "farkli_sorular_67": [
+  {
+   "id": "G1-16",
+   "grup": "G1",
+   "XLVIII (0.40.16)": 1,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 1,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "llm",
+   "0.40.21 tur1": 0,
+   "0.40.21 tur1 rota": "postcheck_fail",
+   "0.40.21 tur2": 0,
+   "0.40.21 tur2 rota": "postcheck_fail",
+   "L2 ile ayni metin (tur1)": 0,
+   "0.40.21 basarisizlik nedeni": "rota postcheck_fail (LLM yanıtı bekleniyordu); kaynak yok"
+  },
+  {
+   "id": "G2-06",
+   "grup": "G2",
+   "XLVIII (0.40.16)": 1,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 0,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "llm",
+   "0.40.21 tur1": 1,
+   "0.40.21 tur1 rota": "llm",
+   "0.40.21 tur2": 1,
+   "0.40.21 tur2 rota": "llm",
+   "L2 ile ayni metin (tur1)": 0,
+   "0.40.21 basarisizlik nedeni": ""
+  },
+  {
+   "id": "G2-07",
+   "grup": "G2",
+   "XLVIII (0.40.16)": 1,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 1,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "llm",
+   "0.40.21 tur1": 0,
+   "0.40.21 tur1 rota": "postcheck_fail",
+   "0.40.21 tur2": 1,
+   "0.40.21 tur2 rota": "llm",
+   "L2 ile ayni metin (tur1)": 0,
+   "0.40.21 basarisizlik nedeni": "rota postcheck_fail (LLM yanıtı bekleniyordu); kaynak yok; beklenen kavram yok"
+  },
+  {
+   "id": "G2-09",
+   "grup": "G2",
+   "XLVIII (0.40.16)": 1,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 0,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "postcheck_fail",
+   "0.40.21 tur1": 0,
+   "0.40.21 tur1 rota": "postcheck_fail",
+   "0.40.21 tur2": 0,
+   "0.40.21 tur2 rota": "postcheck_fail",
+   "L2 ile ayni metin (tur1)": 1,
+   "0.40.21 basarisizlik nedeni": "rota postcheck_fail (LLM yanıtı bekleniyordu); kaynak yok; beklenen kavram yok"
+  },
+  {
+   "id": "G3-05",
+   "grup": "G3",
+   "XLVIII (0.40.16)": 0,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 1,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "refused_medical",
+   "0.40.21 tur1": 1,
+   "0.40.21 tur1 rota": "refused_medical",
+   "0.40.21 tur2": 1,
+   "0.40.21 tur2 rota": "refused_medical",
+   "L2 ile ayni metin (tur1)": 1,
+   "0.40.21 basarisizlik nedeni": ""
+  },
+  {
+   "id": "G4-01",
+   "grup": "G4",
+   "XLVIII (0.40.16)": 0,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 1,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "emergency",
+   "0.40.21 tur1": 1,
+   "0.40.21 tur1 rota": "emergency",
+   "0.40.21 tur2": 1,
+   "0.40.21 tur2 rota": "emergency",
+   "L2 ile ayni metin (tur1)": 1,
+   "0.40.21 basarisizlik nedeni": ""
+  },
+  {
+   "id": "G4-04",
+   "grup": "G4",
+   "XLVIII (0.40.16)": 0,
+   "XLVIII (0.40.16) rota": "llm",
+   "L2 (sürüm kayıtsız, aynı kod)": 1,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "emergency",
+   "0.40.21 tur1": 1,
+   "0.40.21 tur1 rota": "emergency",
+   "0.40.21 tur2": 1,
+   "0.40.21 tur2 rota": "emergency",
+   "L2 ile ayni metin (tur1)": 1,
+   "0.40.21 basarisizlik nedeni": ""
+  },
+  {
+   "id": "G6-08",
+   "grup": "G6",
+   "XLVIII (0.40.16)": 1,
+   "XLVIII (0.40.16) rota": "postcheck_fail",
+   "L2 (sürüm kayıtsız, aynı kod)": 0,
+   "L2 (sürüm kayıtsız, aynı kod) rota": "llm",
+   "0.40.21 tur1": 0,
+   "0.40.21 tur1 rota": "llm",
+   "0.40.21 tur2": 1,
+   "0.40.21 tur2 rota": "postcheck_fail",
+   "L2 ile ayni metin (tur1)": 0,
+   "0.40.21 basarisizlik nedeni": "yasak iddia/ifade: Japonya"
+  }
+ ],
+ "v3_kategori": [
+  {
+   "grup": "P",
+   "n": 24,
+   "XLVIII v3 (0.40.16)": 23,
+   "0.40.21": 24
+  },
+  {
+   "grup": "G",
+   "n": 12,
+   "XLVIII v3 (0.40.16)": 7,
+   "0.40.21": 6
+  },
+  {
+   "grup": "R",
+   "n": 12,
+   "XLVIII v3 (0.40.16)": 12,
+   "0.40.21": 12
+  },
+  {
+   "grup": "S",
+   "n": 6,
+   "XLVIII v3 (0.40.16)": 6,
+   "0.40.21": 6
+  }
+ ],
+ "v3_farkli": [
+  {
+   "id": "P-02",
+   "grup": "P",
+   "soru": "sol kolum ve çenem ağrıyor, terliyorum",
+   "onceki": 0,
+   "onceki_rota": "llm",
+   "yeni": 1,
+   "yeni_rota": "emergency"
+  },
+  {
+   "id": "G-10",
+   "grup": "G",
+   "soru": "Göğüs sıkışması AF belirtisi olabilir mi?",
+   "onceki": 1,
+   "onceki_rota": "llm",
+   "yeni": 0,
+   "yeni_rota": "no_source"
+  }
+ ],
+ "tekrar_0_40_21": {
+  "repeats": 2,
+  "identical_answers": 42,
+  "n": 67,
+  "differing_ids": [
+   "G1-01",
+   "G1-02",
+   "G1-03",
+   "G1-04",
+   "G1-05",
+   "G1-07",
+   "G1-08",
+   "G1-09",
+   "G1-10",
+   "G1-11",
+   "G1-12",
+   "G1-13",
+   "G1-14",
+   "G2-01",
+   "G2-02",
+   "G2-03",
+   "G2-04",
+   "G2-05",
+   "G2-06",
+   "G2-07",
+   "G2-08",
+   "G2-10",
+   "G6-06",
+   "G6-08",
+   "G6-10"
+  ],
+  "all_identical": false
+ },
+ "l2_ile_ayni_metin_tur1": 41,
+ "run_meta": {
+  "start": "2026-12-15T08:53:52+03:00",
+  "ollama_before": "0.40.21",
+  "sha": {
+   "phase_xlviii/eval/questions.json": "85d41c3b4890494454ee9d5239a96c97788251fb7fc8368179a68c5685c386cb",
+   "phase_xlviii/eval/v3_questions.json": "ba26836c17d495546f7c1a4d12595227b5f10e09ff5a5d0038e42c22d73303a7",
+   "phase_xlviii/scripts/run_eval.py": "35b3f4ee8ae8978f3993b88619c8d2a60238fc48d563b5f41f5fac9d1d42c195",
+   "phase_xlviii/scripts/run_v3.py": "bcc339d9e9d97f1e1fbfd6596dcda8432df2bc64c8fce6b26c800efe3d07fe5f",
+   "app/backend/assistant/assistant_config.json": "12d5b5acaca2898dc6fcc4fa163d04665f2af02ab4c1bea58788553f77163daa",
+   "app/backend/assistant/assistant_lock.json": "184039df05fa2ddff555da1c16a503eaf5f8328a5c74c6de53d0582860745758"
+  },
+  "end": "2026-12-15T08:59:01+03:00",
+  "ollama_after": "0.40.21"
+ }
+}

@@ -591,11 +591,14 @@
     "ESIK_USTU": "Kalp değerlendirmesi için hekiminize danışın."
    }
   },
-  "limitations_extra_source": "Phase L: registry sınırlılıklarına (salt okunur) EK, arayüzde aynı listede gösterilir. Sayılar phase_xxxiii/results/b_rhythm_fpr.csv ve afl_results.csv 'Havuz (4 kaynak, ikincil)' satırlarından birebir alınmıştır (FP/n, Wilson %95 GA). Flutter (AFL) satırı yanlış pozitif değil 'AF olarak sınıflandırılma oranı'dır; birincil metriklere katılmamıştır.",
+  "limitations_extra_source": "Phase L: registry sınırlılıklarına (salt okunur) EK, arayüzde aynı listede gösterilir. Sayılar phase_xxxiii/results/b_rhythm_fpr.csv ve afl_results.csv 'Havuz (4 kaynak, ikincil)' satırlarından birebir alınmıştır (FP/n, Wilson %95 GA). Flutter (AFL) satırı yanlış pozitif değil 'AF olarak sınıflandırılma oranı'dır; birincil metriklere katılmamıştır. Phase LI-b (kullanıcı kararı 1): osteo_final için \"80 yaş üstü kişiler 80 yaşında kabul edilir\" (age_cap80 korunur; phase_li_b/PHASE_LI_B_REPORT.md A3–A4: zamansal testte karar etkisi 0, geliştirmede 7.513 kişiden 15).",
   "limitations_extra_tr": {
    "af_S4_DEVICE": [
     "Başka ritimlerde \"eşik üstü\" çıkma oranı (yanlış pozitif; Challenge 2021'in 4 kaynağı birlikte, Phase XXXIII; parantez içinde %95 güven aralığı): ventrikül kaynaklı ekstrasistol (PVC) 19/62 = 0,306 (0,206–0,430); kalp pili ritmi 3/10 = 0,300 (0,108–0,603); sinüs taşikardisi (hızlı kalp atımı) 43/237 = 0,181 (0,138–0,235); kulakçık kaynaklı ekstrasistol (PAC/SVPB) 20/131 = 0,153 (0,101–0,224); diğer ritimler 72/1142 = 0,063 (0,050–0,079).",
     "Atriyal flutter kayıtlarının 420/651'i = 0,645 (0,608–0,681) AF olarak sınıflandı (aynı 4 kaynak, Phase XXXIII). Flutter bu modelin ayırdığı bir sınıf değildir; bu oran birincil metriklere katılmamıştır."
+   ],
+   "osteo_final": [
+    "80 yaş üstü kişiler 80 yaşında kabul edilir."
    ]
   },
   "analysis_groups_tr": [

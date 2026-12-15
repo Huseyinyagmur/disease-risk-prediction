@@ -7,7 +7,10 @@ KBH dm_pills/dm_insulin eğitim tanımıyla; HTN eGFR yaşı 80'de kırpılır.
     2 ondalık, sonrası 1 ondalık) olan 5 modelde BEKLENEN BAŞARISIZLIK (strict xfail); osteo'da ayrıca yaş farkı.
     CAD, anemi, KOAH, HTN, fibrozis: xfail işareti kaldırıldı, geçer.
   * test_parity_explained: her fark ya (a) 2 ondalıklı kaynak döngüsünden gelen BMI (|Δ| ≤ 0,05) ya da (b) belgelenmiş
-    osteo yaş sınırlılığıdır (kullanıcı kararı 2: age_cap80 korunur)."""
+    osteo yaş sınırlılığıdır (kullanıcı kararı 2: age_cap80 korunur).
+  * Phase LI-b (phase_li_b/PHASE_LI_B_REPORT.md A1–A5): kilitli test kümelerinde (osteo J, DM G+H, KBH I) uygulamanın sonuç
+    verdiği kişilerde karar değişikliği 0; osteo farkı yalnız geliştirmede (7.513 kişiden 15; yaş 81–85 -> 80 ve 0,01 BMI).
+    Kullanıcı kararı (LI-b): düzeltme UYGULANMAZ, xfail korunur; sınırlılık arayüzde "80 yaş üstü kişiler 80 yaşında kabul edilir"."""
 import pytest
 
 import parity_lib as PL
@@ -15,7 +18,8 @@ import parity_lib as PL
 MODELS = ['cad_DEVICE', 'dm_A', 'dm_B', 'anemia_LR16', 'copd_S4_DEVICE', 'htn_M1', 'fibrosis_final', 'osteo_final', 'ckd_A', 'ckd_B']
 MIXED_BMI_PRECISION = {'dm_A', 'dm_B', 'osteo_final', 'ckd_A', 'ckd_B'}
 KNOWN_LIMITATIONS = {
-    ('osteo_final', 'age'): 'kullanıcı kararı 2: age_cap80 korunur; NHANES D (2005–06) yaşı 85\'te kodlu, eğitimde kırpılmamış',
+    ('osteo_final', 'age'): 'kullanıcı kararı 2 (Phase LI-b\'de yeniden onaylandı): age_cap80 korunur; NHANES D (2005–06) yaşı 85\'te kodlu, '
+                            'eğitimde kırpılmamış; geliştirmede 15/7.513 karar, zamansal testte 0 (phase_li_b/PHASE_LI_B_REPORT.md A3)',
 }
 _CACHE = {}
 
@@ -60,7 +64,8 @@ def test_ckd_meds_now_match_training(service):
 
 @pytest.mark.parametrize('model', [pytest.param(m, marks=[_tree(m), pytest.mark.xfail(
     strict=True, reason='eğitim BMI\'si döngüye göre karışık hassasiyetli (≤2009–10: 0,01; sonrası 0,1); tek yuvarlama '
-                        'ikisini birden üretemez' + (' + osteo yaş (age_cap80, karar 2)' if m == 'osteo_final' else ''))])
+                        'ikisini birden üretemez' + (' + osteo yaş (age_cap80, karar 2)' if m == 'osteo_final' else '')
+                        + '; Phase LI-b: test kümesinde karar etkisi 0, düzeltme uygulanmadı (phase_li_b/PHASE_LI_B_REPORT.md)')])
     if m in MIXED_BMI_PRECISION else pytest.param(m, marks=_tree(m)) for m in MODELS])
 def test_parity_strict(service, model):
     r, _ = _run(service, model)

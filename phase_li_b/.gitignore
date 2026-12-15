@@ -1,0 +1,4 @@
+# Büyük SHA envanterleri ve loglar izlenmez
+outputs/sha_before.json
+outputs/sha_after.json
+logs/

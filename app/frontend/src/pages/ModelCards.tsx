@@ -13,6 +13,8 @@ const MODE_TR: Record<string, string> = {
 export function ModelCards() {
   const { models, schema } = useSession();
   if (!models) return <p className="text-sm text-slate-600">Model listesi yükleniyor…</p>;
+  // registry sınırlılıkları (salt okunur) + app_config ek sınırlılıkları; sonuç kartıyla aynı liste (ResultCard)
+  const limitationsOf = (m: { model_id: string; limitations: string[] }) => [...m.limitations, ...(schema?.ui?.limitations_extra_tr?.[m.model_id] ?? [])];
   return (
     <div>
       <PageTitle sub="Sunucudaki registry'den (/models) — yalnız uygulamada görünür modeller. Metrikler registry'den aynen alınmıştır.">
@@ -45,8 +47,8 @@ export function ModelCards() {
                   <p className="mt-1 text-xs"><span className="font-medium">Koşullu:</span> {m.fields.conditional.map((f) => fieldLabel(schema, f)).join(', ')}</p>
                 )}
               </Collapsible>
-              <Collapsible title={`Sınırlılıklar (${m.limitations.length})`}>
-                <ul className="list-disc space-y-1 pl-5 text-xs">{m.limitations.map((x) => <li key={x}>{x}</li>)}</ul>
+              <Collapsible title={`Sınırlılıklar (${limitationsOf(m).length})`} testId="model-limitations">
+                <ul className="list-disc space-y-1 pl-5 text-xs">{limitationsOf(m).map((x) => <li key={x}>{x}</li>)}</ul>
               </Collapsible>
               {m.schema_v2_changes.length > 0 && (
                 <Collapsible title={`Şema v2 değişiklikleri (${m.schema_v2_changes.length})`}>

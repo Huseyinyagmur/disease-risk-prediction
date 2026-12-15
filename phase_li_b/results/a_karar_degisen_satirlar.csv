@@ -1,0 +1,82 @@
+﻿model,rol,satir,dongu,cinsiyet,uygulama_sonuc_uretti,egitim_hucre,uygulama_hucre,skor_esik_orani_egitim,skor_esik_orani_uygulama,farkli_feature
+osteo_final,gelistirme,1,D,erkek,True,FP,TN,1.16219,0.9393,age: 83.0 -> 80.0; bmi: 27.53 -> 27.5
+osteo_final,gelistirme,2,D,erkek,False,FP,TN,1.04769,0.72803,age: 85.0 -> 80.0
+osteo_final,gelistirme,3,D,erkek,True,FP,TN,1.07624,0.74589,age: 85.0 -> 80.0; bmi: 27.27 -> 27.3
+osteo_final,gelistirme,4,D,erkek,True,FP,TN,1.30877,0.91607,age: 85.0 -> 80.0; bmi: 26.82 -> 26.8
+osteo_final,gelistirme,5,D,erkek,True,FP,TN,1.0502,0.97296,age: 81.0 -> 80.0; bmi: 24.16 -> 24.2
+osteo_final,gelistirme,6,D,kadin,True,FP,TN,1.14129,0.91828,age: 83.0 -> 80.0; bmi: 35.49 -> 35.5
+osteo_final,gelistirme,7,D,erkek,True,FP,TN,1.2912,0.89869,age: 85.0 -> 80.0; bmi: 27.07 -> 27.1
+osteo_final,gelistirme,8,D,erkek,True,FP,TN,1.32792,0.9259,age: 85.0 -> 80.0; bmi: 28.58 -> 28.6
+osteo_final,gelistirme,9,D,erkek,True,FP,TN,1.14716,0.99765,age: 82.0 -> 80.0; bmi: 24.14 -> 24.1
+osteo_final,gelistirme,10,D,erkek,True,FP,TN,1.15049,0.85721,age: 84.0 -> 80.0; bmi: 22.35 -> 22.4
+osteo_final,gelistirme,11,D,kadin,True,TN,FP,0.99851,1.00061,bmi: 18.72 -> 18.7
+osteo_final,gelistirme,12,D,erkek,True,FP,TN,1.19162,0.89317,age: 84.0 -> 80.0
+osteo_final,gelistirme,13,D,kadin,True,FP,TN,1.04057,0.71913,age: 85.0 -> 80.0; bmi: 32.65 -> 32.7
+osteo_final,gelistirme,14,D,erkek,False,FP,TN,1.34557,0.94449,age: 85.0 -> 80.0; bmi: 24.84 -> 24.8
+osteo_final,gelistirme,15,E,erkek,True,FP,TN,1.00177,0.99757,bmi: 26.36 -> 26.4
+osteo_final,gelistirme,16,E,kadin,True,TN,FP,0.99775,1.003,bmi: 26.75 -> 26.7
+osteo_final,gelistirme,17,F,erkek,True,TN,FP,0.99504,1.00027,bmi: 24.65 -> 24.6
+dm_A,test,1,G,kadin,False,FP,TN,1.03198,0.96312,sbp: 135.33333333333334 -> None; dbp: 76.66666666666667 -> None
+dm_A,test,2,G,kadin,False,FP,TN,1.02392,0.91731,sbp: 148.0 -> None; dbp: 64.66666666666667 -> None
+dm_A,test,3,G,erkek,False,FP,TN,1.30277,0.97078,sbp: 198.66666666666666 -> None; dbp: 80.0 -> None
+dm_A,test,4,G,erkek,False,TN,FP,0.96393,1.06289,sbp: 96.0 -> None; dbp: 75.33333333333333 -> None
+dm_A,test,5,G,kadin,False,FP,TN,1.08074,0.86195,sbp: 173.33333333333334 -> None; dbp: 69.33333333333333 -> None
+dm_A,test,6,G,erkek,False,FP,TN,1.01345,0.9045,sbp: 137.33333333333334 -> None; dbp: 101.33333333333333 -> None
+dm_A,test,7,G,kadin,False,FP,TN,1.07353,0.96123,sbp: 144.0 -> None; dbp: 82.0 -> None
+dm_A,test,8,G,kadin,False,FP,TN,1.00068,0.75468,sbp: 177.33333333333334 -> None; dbp: 80.66666666666667 -> None
+dm_A,test,9,G,kadin,False,TN,FP,0.99733,1.02768,sbp: 112.66666666666667 -> None; dbp: 74.0 -> None
+dm_A,test,10,G,kadin,False,FN,TP,0.93764,1.02394,sbp: 104.0 -> None; dbp: 59.0 -> None
+dm_A,test,11,H,kadin,False,FP,TN,1.06654,0.95407,sbp: 139.33333333333334 -> None; dbp: 97.33333333333333 -> None
+dm_A,test,12,H,kadin,False,FP,TN,1.11057,0.89563,sbp: 166.0 -> None; dbp: 90.0 -> None
+dm_A,test,13,H,erkek,False,TN,FP,0.98884,1.01442,sbp: 114.0 -> None; dbp: 73.33333333333333 -> None
+dm_A,test,14,H,kadin,False,FP,TN,1.07432,0.98277,sbp: 141.33333333333334 -> None; dbp: 74.66666666666667 -> None
+dm_A,test,15,H,erkek,False,FP,TN,1.0393,0.87311,sbp: 154.66666666666666 -> None; dbp: 89.33333333333333 -> None
+dm_A,test,16,H,kadin,False,FP,TN,1.07275,0.98862,sbp: 134.66666666666666 -> None; dbp: 90.66666666666667 -> None
+dm_A,test,17,H,erkek,False,FP,TN,1.0305,0.92568,sbp: 137.33333333333334 -> None; dbp: 98.0 -> None
+dm_A,test,18,H,erkek,False,FP,TN,1.07336,0.88286,sbp: 157.33333333333334 -> None; dbp: 99.33333333333333 -> None
+dm_A,test,19,H,kadin,False,FP,TN,1.07947,0.99837,sbp: 136.0 -> None; dbp: 84.0 -> None
+dm_A,test,20,H,erkek,False,FP,TN,1.00167,0.9284,sbp: 136.0 -> None; dbp: 78.0 -> None
+dm_A,test,21,H,kadin,False,FP,TN,1.30295,0.86611,sbp: 228.0 -> None; dbp: 66.0 -> None
+dm_A,test,22,H,kadin,False,FP,TN,1.01601,0.99111,sbp: 125.33333333333333 -> None; dbp: 75.33333333333333 -> None
+dm_A,test,23,H,erkek,False,FP,TN,1.05431,0.98181,sbp: 133.33333333333334 -> None; dbp: 86.0 -> None
+dm_A,test,24,H,kadin,False,FP,TN,1.0836,0.97478,sbp: 144.0 -> None; dbp: 79.33333333333333 -> None
+dm_A,test,25,H,kadin,False,FP,TN,1.0621,0.96512,sbp: 142.0 -> None; dbp: 76.66666666666667 -> None
+dm_B,test,1,G,kadin,False,FP,TN,1.22277,0.96237,sbp: 187.33333333333334 -> None; dbp: 53.333333333333336 -> None
+dm_B,test,2,G,kadin,False,FP,TN,1.03361,0.88729,sbp: 155.33333333333334 -> None; dbp: 54.666666666666664 -> None
+dm_B,test,3,G,kadin,False,FP,TN,1.06431,0.89249,sbp: 162.0 -> None; dbp: 54.0 -> None
+dm_B,test,4,G,kadin,False,FP,TN,1.00004,0.9423,sbp: 137.33333333333334 -> None; dbp: 77.33333333333333 -> None
+dm_B,test,5,G,kadin,False,FP,TN,1.05589,0.87175,sbp: 166.66666666666666 -> None; dbp: 60.0 -> None
+dm_B,test,6,G,kadin,False,FP,TN,1.06053,0.98227,sbp: 144.0 -> None; dbp: 82.0 -> None
+dm_B,test,7,G,erkek,False,FP,TN,1.02704,0.92619,sbp: 146.66666666666666 -> None; dbp: 68.66666666666667 -> None
+dm_B,test,8,G,kadin,False,TN,FP,0.99263,1.01939,sbp: 115.33333333333333 -> None; dbp: 78.66666666666667 -> None
+dm_B,test,9,H,kadin,False,FP,TN,1.0276,0.98055,sbp: 139.33333333333334 -> None; dbp: 97.33333333333333 -> None
+dm_B,test,10,H,erkek,False,FP,TN,1.03621,0.93979,sbp: 146.0 -> None; dbp: 70.66666666666667 -> None
+dm_B,test,11,H,kadin,False,FP,TN,1.09694,0.94267,sbp: 166.0 -> None; dbp: 89.33333333333333 -> None
+dm_B,test,12,H,erkek,False,FP,TN,1.02833,0.94807,sbp: 139.33333333333334 -> None; dbp: 60.666666666666664 -> None
+dm_B,test,13,H,erkek,False,FP,TN,1.03608,0.99109,sbp: 134.66666666666666 -> None; dbp: 80.0 -> None
+dm_B,test,14,H,erkek,False,FP,TN,1.08715,0.96397,sbp: 159.33333333333334 -> None; dbp: 96.0 -> None
+dm_B,test,15,H,kadin,False,FP,TN,1.10173,0.99256,sbp: 150.0 -> None; dbp: 72.0 -> None
+dm_B,test,16,H,erkek,False,TP,FN,1.01662,0.91944,sbp: 146.0 -> None; dbp: 70.0 -> None
+dm_B,test,17,H,erkek,False,TN,FP,0.97016,1.07971,sbp: 88.66666666666667 -> None; dbp: 59.333333333333336 -> None
+dm_B,test,18,H,kadin,False,FP,TN,1.20013,0.97054,sbp: 186.0 -> None; dbp: 84.0 -> None
+dm_B,test,19,H,kadin,False,FP,TN,1.02193,0.93418,sbp: 144.0 -> None; dbp: 72.0 -> None
+dm_B,test,20,H,erkek,False,FP,TN,1.07869,0.86171,sbp: 170.66666666666666 -> None; dbp: 40.0 -> None
+dm_B,test,21,H,kadin,False,FP,TN,1.03426,0.95327,sbp: 144.0 -> None; dbp: 79.33333333333333 -> None
+dm_B,test,22,H,kadin,False,FP,TN,1.01768,0.97898,sbp: 127.0 -> None; dbp: 55.0 -> None
+dm_B,test,23,H,kadin,False,FP,TN,1.16631,0.97497,sbp: 170.66666666666666 -> None; dbp: 64.66666666666667 -> None
+dm_B,test,24,H,erkek,False,FP,TN,1.0758,0.98841,sbp: 146.0 -> None; dbp: 80.0 -> None
+dm_B,test,25,H,kadin,False,FP,TN,1.14159,0.99336,sbp: 161.33333333333334 -> None; dbp: 74.66666666666667 -> None
+ckd_A,test,1,I,erkek,False,TP,FN,3.38378,0.79869,sbp: 180.0 -> None; dbp: 96.0 -> None
+ckd_A,test,2,I,erkek,False,FP,TN,1.23068,0.44132,sbp: 150.0 -> None; dbp: 88.0 -> None
+ckd_A,test,3,I,erkek,False,TP,FN,1.57722,0.36585,sbp: 148.0 -> None; dbp: 102.0 -> None
+ckd_A,test,4,I,erkek,False,FP,TN,1.03508,0.48729,sbp: 142.0 -> None; dbp: 94.0 -> None
+ckd_A,test,5,I,kadin,False,FP,TN,1.70741,0.83276,sbp: 152.0 -> None; dbp: 80.0 -> None
+ckd_A,test,6,I,kadin,False,TP,FN,1.76997,0.99314,sbp: 162.0 -> None; dbp: 80.0 -> None
+ckd_A,test,7,I,kadin,False,FP,TN,1.14281,0.5341,sbp: 146.0 -> None; dbp: 96.0 -> None
+ckd_A,test,8,I,kadin,False,FP,TN,1.49777,0.85987,sbp: 140.0 -> None; dbp: 76.0 -> None
+ckd_B,test,1,I,erkek,False,TP,FN,2.73329,0.77922,sbp: 180.0 -> None; dbp: 96.0 -> None
+ckd_B,test,2,I,erkek,False,FP,TN,1.05259,0.38868,sbp: 150.0 -> None; dbp: 88.0 -> None
+ckd_B,test,3,I,erkek,False,TP,FN,1.33804,0.29372,sbp: 148.0 -> None; dbp: 102.0 -> None
+ckd_B,test,4,I,erkek,False,FP,TN,1.03226,0.9822,sbp: 122.0 -> None; dbp: 84.0 -> None
+ckd_B,test,5,I,kadin,False,TP,FN,1.38064,0.83905,sbp: 162.0 -> None; dbp: 80.0 -> None
+ckd_B,test,6,I,kadin,False,FP,TN,1.04847,0.59175,sbp: 140.0 -> None; dbp: 76.0 -> None

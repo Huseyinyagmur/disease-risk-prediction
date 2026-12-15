@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { EligState, Evidence, Metric, Tier } from '../api/types';
+import type { EligState, Evidence, Metric, Schema, Tier } from '../api/types';
 import { ELIG_LOOK, NOT_STARTED_LOOK } from '../lib/status';
 import { term, t } from '../lib/ui';
 import { useSession, type Page } from '../state/session';
@@ -74,6 +74,12 @@ export function StateBadge({ state, notStarted = false }: { state: EligState; no
       {notStarted ? t(schema, 'panel_not_started') : term(schema, 'eligibility', state)}
     </span>
   );
+}
+
+/** Phase LI: model için kısa not (app_config > ui.model_notes_tr); not yoksa hiçbir şey göstermez. */
+export function ModelNote({ schema, modelId }: { schema: Schema | null; modelId: string }) {
+  const note = schema?.ui?.model_notes_tr?.[modelId];
+  return note ? <p className="mb-3 border-l-4 border-slate-400 pl-3 text-sm text-slate-800" data-testid="model-note">{note}</p> : null;
 }
 
 export function ModulePill({ label }: { label: string }) {

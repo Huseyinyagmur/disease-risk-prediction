@@ -1,0 +1,999 @@
+{
+  "config": {
+    "configFile": "C:\\Bitirme\\HealthRisk_AI_Research_V2\\app\\frontend\\playwright.config.ts",
+    "rootDir": "C:/Bitirme/HealthRisk_AI_Research_V2/app/frontend/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../../phase_li/results/playwright_no_assistant/playwright_results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "../../phase_li/results/playwright_no_assistant/playwright_junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Bitirme/HealthRisk_AI_Research_V2/phase_li/results/playwright_no_assistant/playwright_artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Bitirme/HealthRisk_AI_Research_V2/app/frontend/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.52.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npx vite preview --host 127.0.0.1 --port 4173 --strictPort",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": true,
+      "timeout": 60000
+    }
+  },
+  "suites": [
+    {
+      "title": "assistant.spec.ts",
+      "file": "assistant.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "açıklama asistanı",
+          "file": "assistant.spec.ts",
+          "line": 22,
+          "column": 6,
+          "specs": [
+            {
+              "title": "her sayfada açılır; örnek soru → yerel model yanıtı, kaynak listesi, uyarı; bekleme göstergesi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 205,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:28.284Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "7b892f05db9a15b76833-5be037cb5f7b7d52c5c6",
+              "file": "assistant.spec.ts",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "sonuç ekranından: yalnız etiketler gönderilir (ölçüm değeri yok); acil durum → 112 (LLM yok)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 157,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:28.583Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "7b892f05db9a15b76833-33222fb41fd183dfcbee",
+              "file": "assistant.spec.ts",
+              "line": 57,
+              "column": 3
+            },
+            {
+              "title": "v3: genel bilgi sorusunda acil kelimesi → en üstte 112 uyarı kutusu + normal yanıt; kişisel ifade → sabit 112",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 178,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:28.744Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "7b892f05db9a15b76833-25bf0cb42f844067788e",
+              "file": "assistant.spec.ts",
+              "line": 89,
+              "column": 3
+            },
+            {
+              "title": "mobil (375 px): panel ekrana sığar, yatay kaydırma yok",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 159,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:28.924Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "asistan devre dışı: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "7b892f05db9a15b76833-6f01bfd6eeca51ce0564",
+              "file": "assistant.spec.ts",
+              "line": 109,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "scenarios.spec.ts",
+      "file": "scenarios.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "@normal normal girdi",
+          "file": "scenarios.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "fibrozis: çalışabilir profil -> panel Çalışabilir -> sonuç OK, karar ve kanıt gösterilir",
+              "ok": true,
+              "tags": [
+                "normal"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1076,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:29.097Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-f2f5db1d584639144842",
+              "file": "scenarios.spec.ts",
+              "line": 7,
+              "column": 3
+            },
+            {
+              "title": "fibrozis: yalnız \"Karaciğer fibrozisi\" seçilir -> yalnız gerekli alanlar gönderilir, panel ve sonuç yalnız fibrozis",
+              "ok": true,
+              "tags": [
+                "normal"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1064,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:30.176Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-5a83421d3cdaa6c678c4",
+              "file": "scenarios.spec.ts",
+              "line": 23,
+              "column": 3
+            },
+            {
+              "title": "AF: PTB-XL AF örneği -> OK, 10 öznitelik, lead II grafiği ve RR takogramı",
+              "ok": true,
+              "tags": [
+                "normal"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19739,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:31.244Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-63d6b9671b4e3397bc3f",
+              "file": "scenarios.spec.ts",
+              "line": 41,
+              "column": 3
+            },
+            {
+              "title": "AF: PTB-XL sinüs ritmi örneği -> OK",
+              "ok": true,
+              "tags": [
+                "normal"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18626,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:48:50.988Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-1311adf0a701f61538dc",
+              "file": "scenarios.spec.ts",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "AF: dosyalar sürükle-bırak yerine dosya seçiciyle yüklenir",
+              "ok": true,
+              "tags": [
+                "normal"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18546,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:09.621Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-48cd9df72fb219892adc",
+              "file": "scenarios.spec.ts",
+              "line": 61,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "@eksik eksik girdi",
+          "file": "scenarios.spec.ts",
+          "line": 72,
+          "column": 6,
+          "specs": [
+            {
+              "title": "fibrozis: eksik alanlı profil -> panel \"Eksik: …\" (laboratuvarlar) -> sonuç ABSTAIN ve neden",
+              "ok": true,
+              "tags": [
+                "eksik"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 988,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:28.174Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-49b408f5123bf7bcd09a",
+              "file": "scenarios.spec.ts",
+              "line": 73,
+              "column": 3
+            },
+            {
+              "title": "fibrozis: laboratuvarlar tamamlanınca durum Eksik -> Çalışabilir olur",
+              "ok": true,
+              "tags": [
+                "eksik"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1820,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:29.169Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-5772f6341da18a00418e",
+              "file": "scenarios.spec.ts",
+              "line": 84,
+              "column": 3
+            },
+            {
+              "title": "AF: formda panel \"Eksik: EKG kaydı\" gösterir",
+              "ok": true,
+              "tags": [
+                "eksik"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 978,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:30.996Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-2c2d811eeecfe1c7f7f3",
+              "file": "scenarios.spec.ts",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "AF: yalnız .hea yüklenince analiz başlatılamaz",
+              "ok": true,
+              "tags": [
+                "eksik"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 431,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:31.980Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-9ba422701b93d801f800",
+              "file": "scenarios.spec.ts",
+              "line": 101,
+              "column": 3
+            },
+            {
+              "title": "AF: yaş/cinsiyet yanıtsız -> ABSTAIN (eksik alan)",
+              "ok": true,
+              "tags": [
+                "eksik"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19717,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:32.416Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-00956ac8c0f2239dbb4d",
+              "file": "scenarios.spec.ts",
+              "line": 108,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "@birim birim hatası",
+          "file": "scenarios.spec.ts",
+          "line": 120,
+          "column": 6,
+          "specs": [
+            {
+              "title": "fibrozis: albümin g/L değeri g/dL biriminde -> alan altında aralık hatası; birim g/L seçilince düzelir ve sunucu dönüştürür",
+              "ok": true,
+              "tags": [
+                "birim"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1626,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:52.137Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-5108bba2686e0fcc743d",
+              "file": "scenarios.spec.ts",
+              "line": 121,
+              "column": 3
+            },
+            {
+              "title": "birim hatalı profil: glukoz ve kreatinin alan altı hataları; hesaplama engellenir",
+              "ok": true,
+              "tags": [
+                "birim"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1120,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:53.769Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-869c75ec91b4cc5c5d7c",
+              "file": "scenarios.spec.ts",
+              "line": 138,
+              "column": 3
+            },
+            {
+              "title": "AF: 250 Hz başlıklı kayıt -> ABSTAIN (\"500 Hz değil\")",
+              "ok": true,
+              "tags": [
+                "birim"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 511,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:54.894Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-e95418e53d008eec1224",
+              "file": "scenarios.spec.ts",
+              "line": 153,
+              "column": 3
+            },
+            {
+              "title": "AF: yaş ay cinsinden girilmiş (720) -> sunucu 422 hatası gösterilir",
+              "ok": true,
+              "tags": [
+                "birim"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 632,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:55.409Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-ed85522ac7b1d66ee0f8",
+              "file": "scenarios.spec.ts",
+              "line": 168,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "@kapsam kapsam dışı veri",
+          "file": "scenarios.spec.ts",
+          "line": 179,
+          "column": 6,
+          "specs": [
+            {
+              "title": "fibrozis: gebe kadın profili -> panel Kapsam dışı (gebe) -> sonuç NOT_APPLICABLE",
+              "ok": true,
+              "tags": [
+                "kapsam"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1078,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:56.046Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-03b643d6fa6cf0b17f48",
+              "file": "scenarios.spec.ts",
+              "line": 180,
+              "column": 3
+            },
+            {
+              "title": "fibrozis: 19 yaş -> Kapsam dışı (yaş ≥ 20)",
+              "ok": true,
+              "tags": [
+                "kapsam"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 986,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:57.129Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-51ef58ab3e35acd36655",
+              "file": "scenarios.spec.ts",
+              "line": 189,
+              "column": 3
+            },
+            {
+              "title": "fibrozis: gebelik \"bilmiyorum\" -> Karar verilemez (ABSTAIN)",
+              "ok": true,
+              "tags": [
+                "kapsam"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 973,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:58.120Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-ffca31d27786ee38b15b",
+              "file": "scenarios.spec.ts",
+              "line": 196,
+              "column": 3
+            },
+            {
+              "title": "AF: formda yaş 95 -> panel Kapsam dışı",
+              "ok": true,
+              "tags": [
+                "kapsam"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 879,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:59.098Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-d76bb41267b4fcaaa349",
+              "file": "scenarios.spec.ts",
+              "line": 205,
+              "column": 3
+            },
+            {
+              "title": "AF: EKG ile yaş 95 -> NOT_APPLICABLE",
+              "ok": true,
+              "tags": [
+                "kapsam"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18721,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T18:49:59.982Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "228c869e2a0e583b8177-dafa5b870a2a077fcb3f",
+              "file": "scenarios.spec.ts",
+              "line": 211,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T18:48:25.486Z",
+    "duration": 113717.68400000001,
+    "expected": 19,
+    "skipped": 4,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

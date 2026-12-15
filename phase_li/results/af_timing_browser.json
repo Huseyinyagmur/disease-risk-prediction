@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "run": 0,
+   "record": "00691",
+   "status": "OK",
+   "click_to_request_s": 0.025,
+   "request_to_first_byte_s": 18.049,
+   "server_wall_s": 18.004,
+   "octave_s": 15.378,
+   "upload_and_queue_minus_server_s": 0.044,
+   "download_s": 0.0012,
+   "response_bytes": 19309,
+   "render_after_response_s": 0.153,
+   "click_to_chart_s": 18.228
+  },
+  {
+   "run": 0,
+   "record": "00165",
+   "status": "OK",
+   "click_to_request_s": 0.025,
+   "request_to_first_byte_s": 17.655,
+   "server_wall_s": 17.625,
+   "octave_s": 15.016,
+   "upload_and_queue_minus_server_s": 0.03,
+   "download_s": 0.0008,
+   "response_bytes": 19527,
+   "render_after_response_s": 0.054,
+   "click_to_chart_s": 17.735
+  },
+  {
+   "run": 1,
+   "record": "00691",
+   "status": "OK",
+   "click_to_request_s": 0.03,
+   "request_to_first_byte_s": 18.482,
+   "server_wall_s": 18.453,
+   "octave_s": 15.829,
+   "upload_and_queue_minus_server_s": 0.029,
+   "download_s": 0.0007,
+   "response_bytes": 19308,
+   "render_after_response_s": 0.048,
+   "click_to_chart_s": 18.561
+  },
+  {
+   "run": 1,
+   "record": "00165",
+   "status": "OK",
+   "click_to_request_s": 0.029,
+   "request_to_first_byte_s": 17.542,
+   "server_wall_s": 17.506,
+   "octave_s": 14.914,
+   "upload_and_queue_minus_server_s": 0.036,
+   "download_s": 0.0012,
+   "response_bytes": 19527,
+   "render_after_response_s": 0.049,
+   "click_to_chart_s": 17.621
+  },
+  {
+   "run": 2,
+   "record": "00691",
+   "status": "OK",
+   "click_to_request_s": 0.041,
+   "request_to_first_byte_s": 18.359,
+   "server_wall_s": 18.323,
+   "octave_s": 15.705,
+   "upload_and_queue_minus_server_s": 0.036,
+   "download_s": 0.001,
+   "response_bytes": 19307,
+   "render_after_response_s": 0.057,
+   "click_to_chart_s": 18.458
+  },
+  {
+   "run": 2,
+   "record": "00165",
+   "status": "OK",
+   "click_to_request_s": 0.025,
+   "request_to_first_byte_s": 17.691,
+   "server_wall_s": 17.657,
+   "octave_s": 14.988,
+   "upload_and_queue_minus_server_s": 0.034,
+   "download_s": 0.0011,
+   "response_bytes": 19527,
+   "render_after_response_s": 0.038,
+   "click_to_chart_s": 17.755
+  }
+ ],
+ "note": "Teşhis ölçümü; aynı makine, canlı backend + vite preview + Chromium."
+}

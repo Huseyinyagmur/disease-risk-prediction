@@ -54,7 +54,7 @@ test.describe('@mobil yerleşim', () => {
       await expect(page.getByTestId('analysis-select')).toBeVisible();
       await noHorizontalOverflow(page, `${w} seçim`);
       await barDoesNotOverlap(page, `${w} seçim`);
-      await page.getByTestId('select-all').click(); // Phase L: varsayılan 3 analiz; tüm adımlar için Tümü
+      await page.getByTestId('select-all').click(); // Phase L: varsayılan seçim (Phase LI: 2 analiz); tüm adımlar için Tümü
       await loadProfile(page, 'fibrosis_ready');
       for (const s of ['temel', 'olcumler', 'oyku', 'laboratuvar', 'klinik', 'review']) {
         await gotoStep(page, s);

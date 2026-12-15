@@ -85,6 +85,8 @@ export interface UiText {
   disease_needs_tr?: Record<string, { text: string; none?: boolean }[]>;
   default_selected_module_labels?: string[];
   limitations_extra_tr?: Record<string, string[]>;
+  /** Phase LI: sonuç ve model kartında her zaman görünen kısa not (model_id → metin). */
+  model_notes_tr?: Record<string, string>;
   asst_examples_by_outcome_tr?: Record<string, string>;
   asst_examples_by_disease_tr?: Record<string, string>;
 }

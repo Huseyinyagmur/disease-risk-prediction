@@ -41,7 +41,7 @@ test.describe('@a11y erişilebilirlik', () => {
       await audit(page, 'giris');
       await page.getByTestId('start').click();
       await page.getByTestId('group-deneysel').locator('summary').click();
-      await audit(page, 'analiz_secimi_varsayilan'); // Phase L: varsayılan 3 analiz
+      await audit(page, 'analiz_secimi_varsayilan'); // Phase L: varsayılan seçim (Phase LI: 2 analiz)
       await page.getByTestId('select-all').click();
       await audit(page, 'analiz_secimi');
       await loadProfile(page, 'fibrosis_ready');

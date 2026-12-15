@@ -1936,10 +1936,9 @@
    "asst_new_chat": "Yeni sohbet"
   },
   "default_selected_module_labels": [
-   "ana modül",
-   "araştırma modülü"
+   "ana modül"
   ],
-  "default_selected_source": "Phase L: ilk açılışta yalnız ana modüller + araştırma modülü (osteoporoz) seçili; deneyseller kapalı.",
+  "default_selected_source": "Phase LI (danışman isteği): ilk açılışta yalnız ana modüller (AF, fibrozis) seçili; osteoporoz ve deneyseller seçili gelmez, listede kalır. Önceki (Phase L): ana + araştırma modülü.",
   "disease_needs_tr": {
    "af": [
     {
@@ -2182,7 +2181,11 @@
     "text": "{short}: $2 $3, $4 $5 olarak kullanıldı."
    }
   ],
-  "text_tr_l2_source": "Phase L2: phase_l2/scripts/patch_app_config_l2.py"
+  "text_tr_l2_source": "Phase L2: phase_l2/scripts/patch_app_config_l2.py",
+  "model_notes_source": "Phase LI (danışman isteği): sonuç ve model kartında kısa not. Sayılar: phase_xxx/results/osteo_test_results.csv (erkek satırları), phase_xxx/results/osteo_dev_summary.json (by_sex).",
+  "model_notes_tr": {
+   "osteo_final": "Model kadın ve erkek verisiyle birlikte geliştirildi; geliştirme verisinde osteoporozu olan 566 kişinin 455'i kadındı. Erkeklerde duyarlılık düşük (zamansal testte 31 pozitifin 15'i yakalandı) ve OST skoruna üstünlük gösterilemedi."
+  }
  },
  "form": {
   "sections": [

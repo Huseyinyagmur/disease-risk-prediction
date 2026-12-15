@@ -1,0 +1,107 @@
+<testsuites id="" name="" tests="40" failures="0" skipped="0" errors="0" time="540.104129">
+<testsuite name="a11y.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="3" failures="0" skipped="0" time="71.12" errors="0">
+<testcase name="@a11y erişilebilirlik › axe: tüm ekranlar (1440px)" classname="a11y.spec.ts" time="36.154">
+</testcase>
+<testcase name="@a11y erişilebilirlik › axe: tüm ekranlar (375px)" classname="a11y.spec.ts" time="34.295">
+</testcase>
+<testcase name="@a11y erişilebilirlik › klavye: analiz seçimi → İleri → odak adım başlığında → alan doldurma → Geri; görünür odak" classname="a11y.spec.ts" time="0.671">
+</testcase>
+</testsuite>
+<testsuite name="assistant.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="4" failures="0" skipped="0" time="26.709" errors="0">
+<testcase name="açıklama asistanı › her sayfada açılır; örnek soru → yerel model yanıtı, kaynak listesi, uyarı; bekleme göstergesi" classname="assistant.spec.ts" time="5.992">
+</testcase>
+<testcase name="açıklama asistanı › sonuç ekranından: yalnız etiketler gönderilir (ölçüm değeri yok); acil durum → 112 (LLM yok)" classname="assistant.spec.ts" time="14.77">
+</testcase>
+<testcase name="açıklama asistanı › v3: genel bilgi sorusunda acil kelimesi → en üstte 112 uyarı kutusu + normal yanıt; kişisel ifade → sabit 112" classname="assistant.spec.ts" time="5.473">
+</testcase>
+<testcase name="açıklama asistanı › mobil (375 px): panel ekrana sığar, yatay kaydırma yok" classname="assistant.spec.ts" time="0.474">
+</testcase>
+</testsuite>
+<testsuite name="l2_shots.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="4" failures="0" skipped="0" time="101.983" errors="0">
+<testcase name="@l2shots › d1440 (1440px)" classname="l2_shots.spec.ts" time="29.031">
+</testcase>
+<testcase name="@l2shots › d1920 (1920px)" classname="l2_shots.spec.ts" time="25.178">
+</testcase>
+<testcase name="@l2shots › t768 (768px)" classname="l2_shots.spec.ts" time="24.033">
+</testcase>
+<testcase name="@l2shots › m390 (390px)" classname="l2_shots.spec.ts" time="23.741">
+</testcase>
+</testsuite>
+<testsuite name="mobile.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="3" failures="0" skipped="0" time="5.453" errors="0">
+<testcase name="@mobil yerleşim › 375px: tüm adımlar, sonuçlar, EKG, kartlar, hakkında" classname="mobile.spec.ts" time="1.755">
+</testcase>
+<testcase name="@mobil yerleşim › 768px: tüm adımlar, sonuçlar, EKG, kartlar, hakkında" classname="mobile.spec.ts" time="1.713">
+</testcase>
+<testcase name="@mobil yerleşim › 1440px: tüm adımlar, sonuçlar, EKG, kartlar, hakkında" classname="mobile.spec.ts" time="1.985">
+</testcase>
+</testsuite>
+<testsuite name="privacy.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="2" failures="0" skipped="0" time="20.219" errors="0">
+<testcase name="@gizlilik tarayıcı depolaması ve yenileme › form + sonuç + EKG sonrası depolama boş; yenilemede tüm veri silinir; dış istek yok" classname="privacy.spec.ts" time="19.61">
+</testcase>
+<testcase name="@gizlilik tarayıcı depolaması ve yenileme › sabit uyarı her ekranda görünür" classname="privacy.spec.ts" time="0.609">
+</testcase>
+</testsuite>
+<testsuite name="scenarios.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="19" failures="0" skipped="0" time="109.818" errors="0">
+<testcase name="@normal normal girdi › fibrozis: çalışabilir profil -&gt; panel Çalışabilir -&gt; sonuç OK, karar ve kanıt gösterilir" classname="scenarios.spec.ts" time="1.176">
+</testcase>
+<testcase name="@normal normal girdi › fibrozis: yalnız &quot;Karaciğer fibrozisi&quot; seçilir -&gt; yalnız gerekli alanlar gönderilir, panel ve sonuç yalnız fibrozis" classname="scenarios.spec.ts" time="1.18">
+</testcase>
+<testcase name="@normal normal girdi › AF: PTB-XL AF örneği -&gt; OK, 10 öznitelik, lead II grafiği ve RR takogramı" classname="scenarios.spec.ts" time="19.769">
+</testcase>
+<testcase name="@normal normal girdi › AF: PTB-XL sinüs ritmi örneği -&gt; OK" classname="scenarios.spec.ts" time="18.593">
+</testcase>
+<testcase name="@normal normal girdi › AF: dosyalar sürükle-bırak yerine dosya seçiciyle yüklenir" classname="scenarios.spec.ts" time="18.558">
+</testcase>
+<testcase name="@eksik eksik girdi › fibrozis: eksik alanlı profil -&gt; panel &quot;Eksik: …&quot; (laboratuvarlar) -&gt; sonuç ABSTAIN ve neden" classname="scenarios.spec.ts" time="1.029">
+</testcase>
+<testcase name="@eksik eksik girdi › fibrozis: laboratuvarlar tamamlanınca durum Eksik -&gt; Çalışabilir olur" classname="scenarios.spec.ts" time="1.753">
+</testcase>
+<testcase name="@eksik eksik girdi › AF: formda panel &quot;Eksik: EKG kaydı&quot; gösterir" classname="scenarios.spec.ts" time="0.988">
+</testcase>
+<testcase name="@eksik eksik girdi › AF: yalnız .hea yüklenince analiz başlatılamaz" classname="scenarios.spec.ts" time="0.425">
+</testcase>
+<testcase name="@eksik eksik girdi › AF: yaş/cinsiyet yanıtsız -&gt; ABSTAIN (eksik alan)" classname="scenarios.spec.ts" time="19.78">
+</testcase>
+<testcase name="@birim birim hatası › fibrozis: albümin g/L değeri g/dL biriminde -&gt; alan altında aralık hatası; birim g/L seçilince düzelir ve sunucu dönüştürür" classname="scenarios.spec.ts" time="1.62">
+</testcase>
+<testcase name="@birim birim hatası › birim hatalı profil: glukoz ve kreatinin alan altı hataları; hesaplama engellenir" classname="scenarios.spec.ts" time="1.064">
+</testcase>
+<testcase name="@birim birim hatası › AF: 250 Hz başlıklı kayıt -&gt; ABSTAIN (&quot;500 Hz değil&quot;)" classname="scenarios.spec.ts" time="0.546">
+</testcase>
+<testcase name="@birim birim hatası › AF: yaş ay cinsinden girilmiş (720) -&gt; sunucu 422 hatası gösterilir" classname="scenarios.spec.ts" time="0.688">
+</testcase>
+<testcase name="@kapsam kapsam dışı veri › fibrozis: gebe kadın profili -&gt; panel Kapsam dışı (gebe) -&gt; sonuç NOT_APPLICABLE" classname="scenarios.spec.ts" time="1.077">
+</testcase>
+<testcase name="@kapsam kapsam dışı veri › fibrozis: 19 yaş -&gt; Kapsam dışı (yaş ≥ 20)" classname="scenarios.spec.ts" time="0.982">
+</testcase>
+<testcase name="@kapsam kapsam dışı veri › fibrozis: gebelik &quot;bilmiyorum&quot; -&gt; Karar verilemez (ABSTAIN)" classname="scenarios.spec.ts" time="1.006">
+</testcase>
+<testcase name="@kapsam kapsam dışı veri › AF: formda yaş 95 -&gt; panel Kapsam dışı" classname="scenarios.spec.ts" time="0.882">
+</testcase>
+<testcase name="@kapsam kapsam dışı veri › AF: EKG ile yaş 95 -&gt; NOT_APPLICABLE" classname="scenarios.spec.ts" time="18.702">
+</testcase>
+</testsuite>
+<testsuite name="screenshots.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="4" failures="0" skipped="0" time="88.857" errors="0">
+<testcase name="@screenshots › masaüstü (1440 px)" classname="screenshots.spec.ts" time="25.191">
+</testcase>
+<testcase name="@screenshots › tablet768 (768 px)" classname="screenshots.spec.ts" time="21.018">
+</testcase>
+<testcase name="@screenshots › mobile375 (375 px)" classname="screenshots.spec.ts" time="20.67">
+</testcase>
+<testcase name="@screenshots › Phase L ek görüntüler (masaüstü + tablet)" classname="screenshots.spec.ts" time="21.978">
+</testcase>
+</testsuite>
+<testsuite name="timing.spec.ts" timestamp="2026-12-14T18:39:12.839Z" hostname="chromium" tests="1" failures="0" skipped="0" time="109.914" errors="0">
+<testcase name="@timing › AF arayüz süre ayrıştırması" classname="timing.spec.ts" time="109.914">
+<system-out>
+<![CDATA[{"run":0,"record":"00691","status":"OK","click_to_request_s":0.025,"request_to_first_byte_s":18.049,"server_wall_s":18.004,"octave_s":15.378,"upload_and_queue_minus_server_s":0.044,"download_s":0.0012,"response_bytes":19309,"render_after_response_s":0.153,"click_to_chart_s":18.228}
+{"run":0,"record":"00165","status":"OK","click_to_request_s":0.025,"request_to_first_byte_s":17.655,"server_wall_s":17.625,"octave_s":15.016,"upload_and_queue_minus_server_s":0.03,"download_s":0.0008,"response_bytes":19527,"render_after_response_s":0.054,"click_to_chart_s":17.735}
+{"run":1,"record":"00691","status":"OK","click_to_request_s":0.03,"request_to_first_byte_s":18.482,"server_wall_s":18.453,"octave_s":15.829,"upload_and_queue_minus_server_s":0.029,"download_s":0.0007,"response_bytes":19308,"render_after_response_s":0.048,"click_to_chart_s":18.561}
+{"run":1,"record":"00165","status":"OK","click_to_request_s":0.029,"request_to_first_byte_s":17.542,"server_wall_s":17.506,"octave_s":14.914,"upload_and_queue_minus_server_s":0.036,"download_s":0.0012,"response_bytes":19527,"render_after_response_s":0.049,"click_to_chart_s":17.621}
+{"run":2,"record":"00691","status":"OK","click_to_request_s":0.041,"request_to_first_byte_s":18.359,"server_wall_s":18.323,"octave_s":15.705,"upload_and_queue_minus_server_s":0.036,"download_s":0.001,"response_bytes":19307,"render_after_response_s":0.057,"click_to_chart_s":18.458}
+{"run":2,"record":"00165","status":"OK","click_to_request_s":0.025,"request_to_first_byte_s":17.691,"server_wall_s":17.657,"octave_s":14.988,"upload_and_queue_minus_server_s":0.034,"download_s":0.0011,"response_bytes":19527,"render_after_response_s":0.038,"click_to_chart_s":17.755}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

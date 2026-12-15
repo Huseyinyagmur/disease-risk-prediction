@@ -1,0 +1,6 @@
+# Büyük SHA envanterleri, loglar ve test artefaktları izlenmez (özet raporda; yeniden üretilebilir)
+outputs/sha_before.json
+outputs/sha_after.json
+logs/
+results/playwright*/playwright_artifacts/
+results/suite_shots*/

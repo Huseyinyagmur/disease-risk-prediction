@@ -13,7 +13,9 @@ const count = (hay: string, needle: string) => hay.split(needle).length - 1;
 describe('durum paneli (kompakt)', () => {
   it('hiç bilgi girilmemişken nötr "Henüz bilgi girilmedi"; sarı "Eksik bilgi" yok; ortak gerekçe bir kez', async () => {
     mockFetch({ elig: () => eligEmpty });
+    const u = userEvent.setup();
     renderApp();
+    await u.click(await screen.findByTestId('select-osteoporosis')); // Phase LI: varsayılan seçili değil
     const panel = await screen.findByTestId('routing-panel');
     await waitFor(() => expect(within(panel).getByTestId('panel-fibrosis_final')).toBeInTheDocument());
     for (const id of ['af_S4_DEVICE', 'fibrosis_final', 'osteo_final']) {

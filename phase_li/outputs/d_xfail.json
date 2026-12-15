@@ -1,0 +1,181 @@
+{
+ "seed": 20261214,
+ "band_relative": 0.05,
+ "models": {
+  "dm_A": {
+   "test": "tests/test_parity.py::test_parity_strict[dm_A]",
+   "threshold": 0.4958988256379918,
+   "example_bmi": {
+    "person": "60060",
+    "expected_training": 25.05,
+    "app": 25.1,
+    "abs_delta": 0.05
+   },
+   "synthetic": {
+    "generated": 38000,
+    "first20_in_band": 20,
+    "first20_flips": 0,
+    "big_n_in_band": 2000,
+    "big_flips": 11,
+    "max_relative_score_change": 0.0008291610078803302,
+    "flip_example": {
+     "bmi_training": 27.66,
+     "bmi_app": 27.7,
+     "training_class": "eşik altı",
+     "app_class": "eşik üstü"
+    }
+   },
+   "dev_pool": {
+    "n": 15666,
+    "bmi_differs": 7492,
+    "flips": 1,
+    "below_to_above": 1,
+    "above_to_below": 0,
+    "n_in_band": 787
+   }
+  },
+  "dm_B": {
+   "test": "tests/test_parity.py::test_parity_strict[dm_B]",
+   "threshold": 0.5314872247498732,
+   "example_bmi": {
+    "person": "60537",
+    "expected_training": 41.05,
+    "app": 41.1,
+    "abs_delta": 0.05
+   },
+   "synthetic": {
+    "generated": 40000,
+    "first20_in_band": 20,
+    "first20_flips": 0,
+    "big_n_in_band": 2000,
+    "big_flips": 11,
+    "max_relative_score_change": 0.0007255817547586751,
+    "flip_example": {
+     "bmi_training": 39.82,
+     "bmi_app": 39.8,
+     "training_class": "eşik üstü",
+     "app_class": "eşik altı"
+    }
+   },
+   "dev_pool": {
+    "n": 15471,
+    "bmi_differs": 7428,
+    "flips": 2,
+    "below_to_above": 1,
+    "above_to_below": 1,
+    "n_in_band": 757
+   }
+  },
+  "osteo_final": {
+   "test": "tests/test_parity.py::test_parity_strict[osteo_final]",
+   "threshold": 0.0602885709255003,
+   "example_bmi": {
+    "person": "E_42200",
+    "expected_training": 33.45,
+    "app": 33.4,
+    "abs_delta": 0.05
+   },
+   "example_age": {
+    "person": "D_37304",
+    "expected_training": 82.0,
+    "app": 80.0,
+    "abs_delta": 2.0,
+    "n_in_sample": 5
+   },
+   "synthetic": {
+    "generated": 60000,
+    "first20_in_band": 20,
+    "first20_flips": 0,
+    "big_n_in_band": 1508,
+    "big_flips": 115,
+    "max_relative_score_change": 0.30873975545333643,
+    "bmi_only_flips": 33,
+    "n_age_over80": 151,
+    "flips_age_over80": 85,
+    "flips_age_le80": 30,
+    "first20_age_over80": 0,
+    "first20_flips_bmi_only": 0,
+    "flip_example": {
+     "bmi_training": 33.75,
+     "bmi_app": 33.7,
+     "age_training": 82.0,
+     "age_app": 80.0,
+     "training_class": "eşik üstü",
+     "app_class": "eşik altı"
+    }
+   },
+   "dev_pool": {
+    "n": 7688,
+    "bmi_differs": 5130,
+    "flips": 13,
+    "below_to_above": 1,
+    "above_to_below": 12,
+    "n_in_band": 161
+   }
+  },
+  "ckd_A": {
+   "test": "tests/test_parity.py::test_parity_strict[ckd_A]",
+   "threshold": 0.12660209600798616,
+   "example_bmi": {
+    "person": "60144",
+    "expected_training": 28.25,
+    "app": 28.2,
+    "abs_delta": 0.05
+   },
+   "synthetic": {
+    "generated": 44000,
+    "first20_in_band": 20,
+    "first20_flips": 0,
+    "big_n_in_band": 2000,
+    "big_flips": 33,
+    "max_relative_score_change": 0.1610953739409664,
+    "flip_example": {
+     "bmi_training": 21.92,
+     "bmi_app": 21.9,
+     "training_class": "eşik altı",
+     "app_class": "eşik üstü"
+    }
+   },
+   "dev_pool": {
+    "n": 18411,
+    "bmi_differs": 8537,
+    "flips": 3,
+    "below_to_above": 2,
+    "above_to_below": 1,
+    "n_in_band": 494
+   }
+  },
+  "ckd_B": {
+   "test": "tests/test_parity.py::test_parity_strict[ckd_B]",
+   "threshold": 0.13832509192715003,
+   "example_bmi": {
+    "person": "53272",
+    "expected_training": 32.85,
+    "app": 32.8,
+    "abs_delta": 0.05
+   },
+   "synthetic": {
+    "generated": 40000,
+    "first20_in_band": 20,
+    "first20_flips": 0,
+    "big_n_in_band": 2000,
+    "big_flips": 21,
+    "max_relative_score_change": 0.12720215178121008,
+    "flip_example": {
+     "bmi_training": 18.53,
+     "bmi_app": 18.5,
+     "training_class": "eşik altı",
+     "app_class": "eşik üstü"
+    }
+   },
+   "dev_pool": {
+    "n": 18343,
+    "bmi_differs": 8494,
+    "flips": 2,
+    "below_to_above": 1,
+    "above_to_below": 1,
+    "n_in_band": 419
+   }
+  }
+ }
+}

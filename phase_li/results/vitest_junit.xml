@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="241" failures="0" errors="0" time="36.3196654">
+    <testsuite name="src/phase_l.test.tsx" timestamp="2026-12-14T18:28:36.215Z" hostname="LAPTOP-V013QBHO" tests="11" failures="0" errors="0" skipped="0" time="4.366352">
+        <testcase classname="src/phase_l.test.tsx" name="madde 5: canlı panel eski yanıtı göstermez &gt; &quot;Formu temizle&quot; sonrası, yeni yanıt gelene dek önceki &quot;Hesaplanabilir&quot; durumu görünmez" time="1.6674531">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 5: canlı panel eski yanıtı göstermez &gt; istek başarısız olursa eski durum gösterilmez (yalnız hata)" time="0.9101695">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 6: sonuç özeti şeridi &gt; 9 analiz: durum sayıları sabit sırayla; her öğe karta bağlanır" time="0.4276895">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 6: sonuç özeti şeridi &gt; varsayılan seçimle (Phase LI: 2 analiz) özet yalnız seçilenleri sayar" time="0.1659259">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 6: sonuç özeti şeridi &gt; kartta sonuç kutusu durum simgesi taşır; ikincil bilgiler kapalı" time="0.2929162">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 2: kanıt düzeyi rozetleri kart verisinden &gt; osteoporoz: iç test kaydı yok → üstü çizili + görünür not; zamansal ✓" time="0.3113952">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 2: kanıt düzeyi rozetleri kart verisinden &gt; AF: iç test ve dış doğrulama yapıldı → ikisi de işaretli; yalnız zamansal üstü çizili" time="0.2362346">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 3: AF ek sınırlılıkları (phase_xxxiii) &gt; registry sınırlılıklarına ek olarak ritim bazlı yanlış pozitif satırları listelenir" time="0.2310158">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 7: açıklama asistanı &gt; örnek sorular yalnız sonuç etiketlerinden; etiket yoksa varsayılan örnekler" time="0.0018412">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 7: açıklama asistanı &gt; tablet/mobil (matchMedia eşleşmez): tam ekran, genişlet düğmesi yok" time="0.0878321">
+        </testcase>
+        <testcase classname="src/phase_l.test.tsx" name="madde 4: EKG sayfası &gt; &quot;Örnek kayıtla dene&quot; başlığı ve açıklamalı iki büyük düğme" time="0.0270353">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/phase_l2.test.tsx" timestamp="2026-12-14T18:28:36.229Z" hostname="LAPTOP-V013QBHO" tests="3" failures="0" errors="0" skipped="0" time="2.1700944">
+        <testcase classname="src/phase_l2.test.tsx" name="durum paneli (kompakt) &gt; hiç bilgi girilmemişken nötr &quot;Henüz bilgi girilmedi&quot;; sarı &quot;Eksik bilgi&quot; yok; ortak gerekçe bir kez" time="1.0200486">
+        </testcase>
+        <testcase classname="src/phase_l2.test.tsx" name="durum paneli (kompakt) &gt; eksik alan listesi varsayılan katlı (&quot;Eksikleri göster&quot;); ilerleme x/y" time="0.8231669">
+        </testcase>
+        <testcase classname="src/phase_l2.test.tsx" name="asistan (sohbet görünümü, çekmece) &gt; masaüstünde çekmece + karartma; içerik daralmaz ve inert; boş durumda karşılama + chip; uyarı tek satır" time="0.3239892">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/phase_li.test.tsx" timestamp="2026-12-14T18:28:36.233Z" hostname="LAPTOP-V013QBHO" tests="4" failures="0" errors="0" skipped="0" time="1.6115231">
+        <testcase classname="src/phase_li.test.tsx" name="Phase LI: osteoporoz &gt; varsayılan seçim yalnız AF ve fibrozis" time="0.0062538">
+        </testcase>
+        <testcase classname="src/phase_li.test.tsx" name="Phase LI: osteoporoz &gt; not metni: erkek duyarlılığı ve OST karşılaştırması; kadın/erkek geliştirme bilgisi kaynakla uyumlu" time="0.0044669">
+        </testcase>
+        <testcase classname="src/phase_li.test.tsx" name="Phase LI: osteoporoz &gt; sonuç kartında görünür (katlı değil); diğer kartlarda yok" time="1.136935">
+        </testcase>
+        <testcase classname="src/phase_li.test.tsx" name="Phase LI: osteoporoz &gt; model kartında görünür" time="0.4611078">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/components/AssistantPanel.test.tsx" timestamp="2026-12-14T18:28:36.241Z" hostname="LAPTOP-V013QBHO" tests="9" failures="0" errors="0" skipped="0" time="4.9139213">
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="açıklama asistanı paneli &gt; her sayfada açılır; yerel model notu, örnek sorular; yanıt + kaynak bağlantıları + uyarı; bekleme göstergesi" time="0.8502197">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="açıklama asistanı paneli &gt; sonuç etiketleri yalnız kapalı sözlük (hastalık × durum × eksik alan adı) — form değerleri gönderilmez" time="2.0506826">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="açıklama asistanı paneli &gt; Ollama yokken: panel gerekçeyle devre dışı; uygulamanın geri kalanı çalışır" time="0.2823833">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="açıklama asistanı paneli &gt; 503 yanıtında hata mesajı ve devre dışı durum" time="0.1883013">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="açıklama asistanı paneli &gt; sohbet tarayıcı depolamasına yazılmaz" time="0.1779088">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="Görev 0 — sonuç kartı düzeltmeleri &gt; AF EKG yüklenmemiş: &quot;EKG kaydı gerekiyor&quot; ve &quot;Ne gerekiyor?&quot;" time="0.3496992">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="Görev 0 — sonuç kartı düzeltmeleri &gt; osteoporoz &quot;yapısal boşluk … age_last_period&quot; yalnız Teknik ayrıntı içinde" time="0.2533477">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="Görev 0 — sonuç kartı düzeltmeleri &gt; karar kutusu tekrar satırı: &quot;Araştırma sınıflamasıdır; klinik karar değildir. Olasılık gösterilmez.&quot;" time="0.2462079">
+        </testcase>
+        <testcase classname="src/components/AssistantPanel.test.tsx" name="v3 — genel bilgi sorusunda acil uyarı kutusu &gt; emergency_notice varsa yanıtın üstünde ayrı, belirgin 112 kutusu; normal yanıt ve kaynaklar altında" time="0.5116053">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/components/disclaimer.test.tsx" timestamp="2026-12-14T18:28:36.245Z" hostname="LAPTOP-V013QBHO" tests="4" failures="0" errors="0" skipped="0" time="1.9691893">
+        <testcase classname="src/components/disclaimer.test.tsx" name="sabit uyarı — tek kaynak backend &gt; backend fixture onaylı metni taşır" time="0.0109693">
+        </testcase>
+        <testcase classname="src/components/disclaimer.test.tsx" name="sabit uyarı — tek kaynak backend &gt; arayüz backend ne gönderirse onu gösterir (her ekranda; Giriş ve Hakkında dahil)" time="1.7662484">
+        </testcase>
+        <testcase classname="src/components/disclaimer.test.tsx" name="sabit uyarı — tek kaynak backend &gt; sunucuya ulaşılamazsa metin uydurulmaz; durum bildirilir" time="0.0648581">
+        </testcase>
+        <testcase classname="src/components/disclaimer.test.tsx" name="sabit uyarı — tek kaynak backend &gt; kaynak kodda uyarı metni yok (src/, testler hariç)" time="0.124081">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/components/RoutingPanel.test.tsx" timestamp="2026-12-14T18:28:36.247Z" hostname="LAPTOP-V013QBHO" tests="5" failures="0" errors="0" skipped="0" time="2.7300525">
+        <testcase classname="src/components/RoutingPanel.test.tsx" name="canlı panel — AF çalışma ortamı &gt; ortam yokken, form tam (kişiye özel neden yok): Karar verilemez + gerekçe; Ayrıca satırı yok; EKG yükleme yok" time="1.043204">
+        </testcase>
+        <testcase classname="src/components/RoutingPanel.test.tsx" name="canlı panel — AF çalışma ortamı &gt; ortam yokken, yaş 95: ana etiket Kapsam dışı: yaş …; altında Ayrıca: AF çalışma ortamı yok" time="0.655126">
+        </testcase>
+        <testcase classname="src/components/RoutingPanel.test.tsx" name="canlı panel — AF çalışma ortamı &gt; ortam yokken, boş form: ana etiket Eksik (EKG kaydı değil, yaş); altında Ayrıca: ortam yok" time="0.5123699">
+        </testcase>
+        <testcase classname="src/components/RoutingPanel.test.tsx" name="canlı panel — AF çalışma ortamı &gt; ortam varken (önceki davranış): Eksik … EKG kaydı ve yükleme bağlantısı" time="0.5082599">
+        </testcase>
+        <testcase classname="src/components/RoutingPanel.test.tsx" name="canlı panel — AF çalışma ortamı &gt; stateLine/alsoLine: terim sözlükten + backend gerekçeleri (yalnız sözlükteki sadeleştirme), metin uydurmaz" time="0.0056383">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/pages/DataEntry.test.tsx" timestamp="2026-12-14T18:28:36.249Z" hostname="LAPTOP-V013QBHO" tests="16" failures="0" errors="0" skipped="0" time="10.1777459">
+        <testcase classname="src/pages/DataEntry.test.tsx" name="veri giriş formu (sihirbaz) &gt; ilk adım analiz seçimi; bölümler ve alanlar şemadan üretilir; sabit uyarı görünür" time="0.7871022">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="veri giriş formu (sihirbaz) &gt; koşullu soru: kadın seçilince gebelik (zorunlu) ve GDM soruları açılır, erkekte kapanır" time="1.5855329">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="veri giriş formu (sihirbaz) &gt; ırk sorusu isteğe bağlı, sade açıklamalı ve &quot;Belirtmek istemiyorum&quot; seçeneği var; NHANES kodu yalnız teknik ayrıntıda" time="0.3416328">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="veri giriş formu (sihirbaz) &gt; birim seçici: mmol/L seçilince değer ve birim olduğu gibi sunucuya gider (frontend dönüştürmez)" time="1.8441507">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="veri giriş formu (sihirbaz) &gt; aralık hatası: sunucunun field_errors mesajı alanın altında gösterilir" time="0.5997504">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="veri giriş formu (sihirbaz) &gt; biçim hatası: alan altında gösterilir; hesaplama engellenir ve hatalı adıma bağlantı verilir" time="0.6105879">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="analiz seçimine göre alan filtreleme (backend gerekli alan listesi) &gt; yalnız karaciğer fibrozisi: form yalnız fibrosis_final alanlarını gösterir; klinik adımı yok; istek yalnız bu alanları taşır" time="0.5664151">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="analiz seçimine göre alan filtreleme (backend gerekli alan listesi) &gt; yalnız osteoporoz: tahlil adımı yok; kırık soruları var" time="0.3817039">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="analiz seçimine göre alan filtreleme (backend gerekli alan listesi) &gt; yalnız AF: yalnız yaş ve cinsiyet sorulur; EKG notu gösterilir" time="0.2981072">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="analiz seçimine göre alan filtreleme (backend gerekli alan listesi) &gt; Tümü: tüm modellerin alanları (birleşim); deneysel grup varsayılan kapalı" time="0.5734028">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="analiz seçimine göre alan filtreleme (backend gerekli alan listesi) &gt; canlı panel yalnız seçilen analizleri gösterir" time="0.5293109">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="sihirbaz gezinme &gt; ileri/geri, ilerleme çubuğu ve adım sayacı; veri adımlar arasında bellekte kalır; odak başlığa taşınır" time="0.6428767">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="sihirbaz gezinme &gt; ilk açılışta yalnız ana modüller seçili (Phase LI: osteoporoz seçili DEĞİL ama listede); örnek profil seçimi değiştirmez; seçim yokken &quot;Tümü&quot;nü seçer" time="0.2134227">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="canlı yönlendirme paneli &gt; durum terimleri sözlükten: Hesaplanabilir / Eksik bilgi: … / Bu analiz size uygun değil: … ve modül etiketleri" time="0.4219472">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="canlı yönlendirme paneli &gt; Sonuç üretilemez durumu (ör. gebelik &quot;bilmiyorum&quot;) gerekçesiyle gösterilir" time="0.3852624">
+        </testcase>
+        <testcase classname="src/pages/DataEntry.test.tsx" name="canlı yönlendirme paneli &gt; sunucuya ulaşılamazsa panel hata gösterir" time="0.392504">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/pages/Results.test.tsx" timestamp="2026-12-14T18:28:36.256Z" hostname="LAPTOP-V013QBHO" tests="7" failures="0" errors="0" skipped="0" time="3.7013882">
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; ana modüller üstte, deneyseller ayrı bölümde; olasılık gösterilmez" time="1.0844765">
+        </testcase>
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; karar terimleri sözlükten; eşik üstü fibrozis -&gt; FibroScan yönlendirmesi; ABSTAIN -&gt; &quot;Sonuç üretilmedi&quot; ve neden" time="0.7887759">
+        </testcase>
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; eşik altı -&gt; &quot;dışlamaz&quot; yönlendirmesi; AF uygun değil -&gt; EKG yönlendirmesi" time="0.4549352">
+        </testcase>
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; metrik tabloları varsayılan kapalı (&quot;Ayrıntılı test sonuçları&quot;)" time="0.368169">
+        </testcase>
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; kartların görünür metninde ham alan adı ve model kimliği yok (yalnız teknik ayrıntıda)" time="0.4013889">
+        </testcase>
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; yalnız seçilen analizlerin sonuçları gösterilir" time="0.2793431">
+        </testcase>
+        <testcase classname="src/pages/Results.test.tsx" name="sonuç ekranı &gt; hedefi tanımlayan girdi uyarısı (HbA1c) kartta gösterilir" time="0.3208616">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/demo/profiles.test.ts" timestamp="2026-12-14T18:28:36.260Z" hostname="LAPTOP-V013QBHO" tests="5" failures="0" errors="0" skipped="0" time="0.049402">
+        <testcase classname="src/demo/profiles.test.ts" name="sentetik demo profilleri &gt; dört profil: çalışabilir, eksik, kapsam dışı, birim hatalı" time="0.0052461">
+        </testcase>
+        <testcase classname="src/demo/profiles.test.ts" name="sentetik demo profilleri &gt; fibrosis_ready: tüm alanlar şemada form alanı; birimler seçenekler içinde; kategoriler geçerli" time="0.0167373">
+        </testcase>
+        <testcase classname="src/demo/profiles.test.ts" name="sentetik demo profilleri &gt; missing: tüm alanlar şemada form alanı; birimler seçenekler içinde; kategoriler geçerli" time="0.0007556">
+        </testcase>
+        <testcase classname="src/demo/profiles.test.ts" name="sentetik demo profilleri &gt; out_of_scope: tüm alanlar şemada form alanı; birimler seçenekler içinde; kategoriler geçerli" time="0.0127599">
+        </testcase>
+        <testcase classname="src/demo/profiles.test.ts" name="sentetik demo profilleri &gt; unit_error: tüm alanlar şemada form alanı; birimler seçenekler içinde; kategoriler geçerli" time="0.0075365">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/form.test.ts" timestamp="2026-12-14T18:28:36.263Z" hostname="LAPTOP-V013QBHO" tests="12" failures="0" errors="0" skipped="0" time="0.0432056">
+        <testcase classname="src/lib/form.test.ts" name="form tanımı /schema&apos;dan &gt; yalnız form_input alanları; EKG pipeline alanları formda yok" time="0.0107838">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="form tanımı /schema&apos;dan &gt; her form alanının bir bölümü var ve bölüm şemada tanımlı" time="0.0073229">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="koşullu sorular (ask_when_rule) &gt; gebelik sorusu yalnız kadında" time="0.0004285">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="koşullu sorular (ask_when_rule) &gt; gebelik zorunluluğu: kadın ve yaş ≥ 18 (required_when_rule)" time="0.000519">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="koşullu sorular (ask_when_rule) &gt; son adet yaşı: kadın VE son 12 ayda adet yok" time="0.0002802">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="koşullu sorular (ask_when_rule) &gt; tansiyon ilacı yalnız tansiyon tanısı varsa; GDM yalnız kadında; diyabet ilaçları herkese (v2)" time="0.000307">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="istek gövdesi (dönüşüm yok) &gt; şema biriminde sayı düz, başka birimde {value, unit} olarak gider" time="0.0053667">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="istek gövdesi (dönüşüm yok) &gt; gizli (ask_when sağlanmayan) alanlar gönderilmez" time="0.0005847">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="istek gövdesi (dönüşüm yok) &gt; sayı olmayan girdi biçim hatası olur ve gönderilmez" time="0.0007938">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="istek gövdesi (dönüşüm yok) &gt; aralık denetimi frontend&apos;de yapılmaz (sunucu yetkili): aralık dışı değer de gönderilir" time="0.0025828">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="istek gövdesi (dönüşüm yok) &gt; parseNumber" time="0.0005413">
+        </testcase>
+        <testcase classname="src/lib/form.test.ts" name="birim seçici seçenekleri &gt; ilk seçenek şema birimi, ardından unit_conversions kaynak birimleri" time="0.0007603">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/plain.test.ts" timestamp="2026-12-14T18:28:36.268Z" hostname="LAPTOP-V013QBHO" tests="160" failures="0" errors="0" skipped="0" time="0.0860582">
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; tarama gerçekten metin içeriyor (boş fikstürle geçmesin)" time="0.0083132">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: &quot;doktor zayıf/başarısız böbrek dedi mi&quot; yanıtsız: model yalnız farkında olmayan kişide geçerli" time="0.0048296">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: AF modeli yalnız EKG kaydı (.hea + .dat/.mat) yüklenerek çalışır: POST /ecg/af" time="0.0021427">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: AF modeli yalnız EKG kaydı yüklenerek çalışır: POST /ecg/af (kilitli AF-ECGDELI-OCTAVE-v1)" time="0.0004109">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age: yaş ≥ 90: PTB-XL eğitiminde &gt;89 yaş gizlilik kodluydu (age_cap89_ptbxl), tahmin üretilmez" time="0.000189">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=110 yıl model girdi aralığı dışında [20, 100]" time="0.0003819">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=19 yıl model girdi aralığı dışında [20, 100]" time="0.0001768">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=19 yıl model girdi aralığı dışında [20, 65]" time="0.0002329">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=19 yıl model girdi aralığı dışında [20, 80]" time="0.0015867">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=19 yıl model girdi aralığı dışında [40, 79]" time="0.0004662">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=19 yıl model girdi aralığı dışında [50, 80]" time="0.000379">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=30 yıl model girdi aralığı dışında [40, 79]" time="0.0002234">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=30 yıl model girdi aralığı dışında [50, 80]" time="0.0002078">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=45 yıl model girdi aralığı dışında [50, 80]" time="0.0002733">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=70 yıl model girdi aralığı dışında [20, 65]" time="0.001092">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=80 yıl model girdi aralığı dışında [20, 65]" time="0.0001508">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: age=80 yıl model girdi aralığı dışında [40, 79]" time="0.0001174">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: bmi=111.1 kg/m2 model girdi aralığı dışında [12, 80]" time="0.0001244">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: bmi=111.11 kg/m2 model girdi aralığı dışında [12, 80]" time="0.0001119">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: bmi=7.5 kg/m2 model girdi aralığı dışında [12, 80]" time="0.000105">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: cinsiyet yanıtsız: popülasyon uygunluğu doğrulanamıyor" time="0.0001194">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: diyabet tanısı sorusu yanıtsız: model yalnız tanısız kişide geçerli" time="0.0001018">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: diyabet tanısı var: model yalnız diyabet tanısı almamış kişide geçerli (doğrudan klinik izlem)" time="0.0001029">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: diyaliz: model popülasyonu dışında" time="0.0000973">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: egfr=2.80335 mL/dk/1.73m2 model girdi aralığı dışında [5, 160]" time="0.0001319">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_last_period_years" time="0.0000925">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years" time="0.0000514">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years, sex, cad_chest_pain_type, sbp_1_mmhg, total_chol_mgdl, glucose_fasting_mgdl, cad_resting_ecg, cad_max_hr_bpm, cad_exercise_angina, cad_st_depression_mm, cad_st_slope" time="0.0000492">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years, sex, race_ethnicity, weight_kg, height_cm, waist_cm, smoking_status, alcohol_drinks_per_day, told_diabetes, hba1c_pct, total_chol_mgdl, hdl_mgdl, creatinine_mgdl, urine_albumin_mgl, urine_creatinine_mgdl" time="0.0000482">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years, sex, weight_kg, height_cm, smoking_status, alcohol_drinks_per_day, glucocorticoid_ge1month, fracture_hip, fracture_wrist, fracture_spine, fracture_after_age20, parent_hip_fracture" time="0.0000473">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years, sex, weight_kg, height_cm, smoking_status, fev1_pre_ml, fvc_pre_ml" time="0.0000652">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years, sex, weight_kg, height_cm, waist_cm, alt_ul, ast_ul, ggt_ul, alp_ul, albumin_gdl, platelets_k_ul, glucose_serum_mgdl, hba1c_pct, told_diabetes, tg_mgdl, hdl_mgdl, alcohol_drinks_per_day" time="0.0000464">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): age_years, sex, weight_kg, height_cm, waist_cm, smoking_status, hba1c_pct, alt_ul, ast_ul, total_chol_mgdl, hdl_mgdl, creatinine_mgdl, wbc_k_ul, rbc_m_ul, mcv_fl, rdw_pct, albumin_gdl" time="0.0000479">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): albumin_gdl" time="0.0000478">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): alcohol_drinks_per_day" time="0.0000459">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): alp_ul" time="0.0000454">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): alt_ul" time="0.0000453">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): ast_ul" time="0.0000449">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): cad_max_hr_bpm" time="0.0000447">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): cad_st_depression_mm" time="0.0000477">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): creatinine_mgdl" time="0.0000499">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): dbp_1_mmhg" time="0.0000463">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): dbp_2_mmhg" time="0.000048">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): dbp_3_mmhg" time="0.0000466">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): fev1_pre_ml" time="0.0000583">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): fvc_pre_ml" time="0.0000453">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): ggt_ul" time="0.0000464">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): glucose_fasting_mgdl" time="0.0000461">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): glucose_serum_mgdl" time="0.0000449">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): hba1c_pct" time="0.0000628">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): hdl_mgdl" time="0.0000718">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): height_cm" time="0.0000739">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): hemoglobin_gdl" time="0.0000749">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): on_diabetes_pills" time="0.0000731">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): on_insulin" time="0.0000716">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): platelets_k_ul" time="0.0000725">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): race_ethnicity" time="0.0000728">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): sbp_1_mmhg" time="0.000072">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): sbp_2_mmhg" time="0.0000727">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): sbp_3_mmhg" time="0.0000713">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): sex" time="0.0013671">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): tg_mgdl" time="0.0001813">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): told_diabetes" time="0.00011">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): told_diabetes, age_years, sex, race_ethnicity, weight_kg, height_cm, waist_cm, sbp_1_mmhg, sbp_2_mmhg, sbp_3_mmhg, dbp_1_mmhg, dbp_2_mmhg, dbp_3_mmhg, told_hypertension, family_hx_diabetes, recreational_activity, smoking_status" time="0.0000876">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): told_diabetes, age_years, sex, race_ethnicity, weight_kg, height_cm, waist_cm, sbp_1_mmhg, sbp_2_mmhg, sbp_3_mmhg, dbp_1_mmhg, dbp_2_mmhg, dbp_3_mmhg, told_hypertension, family_hx_diabetes, recreational_activity, smoking_status, total_chol_mgdl, hdl_mgdl, tg_mgdl, alt_ul, uric_acid_mgdl" time="0.0000835">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): told_weak_failing_kidneys, age_years, sex, race_ethnicity, weight_kg, height_cm, waist_cm, sbp_2_mmhg, sbp_3_mmhg, dbp_2_mmhg, dbp_3_mmhg, told_hypertension, told_diabetes, hx_coronary_disease, hx_heart_failure, hx_stroke, smoking_status" time="0.0000795">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): told_weak_failing_kidneys, age_years, sex, race_ethnicity, weight_kg, height_cm, waist_cm, sbp_2_mmhg, sbp_3_mmhg, dbp_2_mmhg, dbp_3_mmhg, told_hypertension, told_diabetes, hx_coronary_disease, hx_heart_failure, hx_stroke, smoking_status, glucose_serum_mgdl, hba1c_pct, total_chol_mgdl, hdl_mgdl, hemoglobin_gdl" time="0.000076">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): total_chol_mgdl" time="0.0000749">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): uric_acid_mgdl" time="0.0000747">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): urine_albumin_mgl" time="0.0000749">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): urine_creatinine_mgdl" time="0.0000761">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): waist_cm" time="0.0000747">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: eksik zorunlu alan(lar): weight_kg" time="0.0000748">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: gebe: model popülasyonu gebe olmayan kişilerdir" time="0.000203">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: gebelik durumu &quot;bilmiyorum&quot;: popülasyon &quot;gebe değil&quot; doğrulanamıyor (katı yorum)" time="0.0001558">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: gebelik durumu yanıtsız (kadın; zorunlu soru): popülasyon &quot;gebe değil&quot; doğrulanamıyor" time="0.0001688">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: pre-BD FEV1/FVC = 0.857 ≥ 0,70: model yalnız obstrüksiyonlu (bronkodilatör testi yapılmış) alt grupta geçerli" time="0.000162">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: pregnant: şemada olmayan değer &apos;maybe&apos;" time="0.0001684">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: tanılı böbrek hastalığı: model yalnız böbrek hastalığı tanısı olmayan kişide geçerli" time="0.0001478">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yapısal boşluk (eğitimdeki tanım, eksik sayılmaz): age_last_period" time="0.0000774">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 110 model popülasyonu dışında (18–89)" time="0.0001527">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 110 model popülasyonu dışında (20–100 (model girdi aralığı))" time="0.0001477">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 110 model popülasyonu dışında (40–79)" time="0.0001452">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 110: erkekte model popülasyonu 20–65" time="0.0001418">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 110: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0001476">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 19 model popülasyonu dışında (20–100 (model girdi aralığı))" time="0.0002466">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 19 model popülasyonu dışında (40–79)" time="0.0001572">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 19 model popülasyonu dışında (≥ 20)" time="0.0022203">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 19 model popülasyonu dışında (≥ 50)" time="0.0002536">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 19: erkekte model popülasyonu 20–65" time="0.0001797">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 19: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0001766">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 30 model popülasyonu dışında (40–79)" time="0.0001581">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 30 model popülasyonu dışında (≥ 50)" time="0.0001518">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 45 model popülasyonu dışında (≥ 50)" time="0.0001515">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 45: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0001526">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 55: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0001513">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 70: erkekte model popülasyonu 20–65" time="0.000148">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 70: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0020943">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 85 model popülasyonu dışında (40–79)" time="0.0002183">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 85: erkekte model popülasyonu 20–65" time="0.0003569">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 85: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0002108">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 95 model popülasyonu dışında (18–89)" time="0.0001674">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 95 model popülasyonu dışında (40–79)" time="0.0001561">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 95: erkekte model popülasyonu 20–65" time="0.000154">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş 95: kadında model popülasyonu 20–44 (gebe olmayan)" time="0.0001518">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: yaş yanıtsız: popülasyon uygunluğu doğrulanamıyor" time="0.0001516">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: ırk/etnik köken yanıtsız: policy.optional_race gereği varsayılan sınıf atanmaz" time="0.0001596">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: şemada olmayan kategori: race_ethnicity=&apos;xyz&apos;" time="0.0001872">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gerekçe sade: şemada olmayan kategori: smoking_status=&apos;sometimes&apos;" time="0.0001592">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: age_last_period_years=150 yıl makul aralık dışında [10, 70]" time="0.0007772">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: age_years=250 yıl makul aralık dışında [18, 120]" time="0.0004248">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: albumin_gdl=23 g/dL makul aralık dışında [1.0, 6.5]" time="0.0002364">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: alcohol_drinks_per_day=70 içki/gün makul aralık dışında [0, 30]" time="0.0002233">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: alp_ul=3010 U/L makul aralık dışında [10, 1500]" time="0.0018898">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: alt_ul=2010 U/L makul aralık dışında [3, 1000]" time="0.0003019">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: ast_ul=2010 U/L makul aralık dışında [3, 1000]" time="0.0002444">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: cad_max_hr_bpm=530 atım/dk makul aralık dışında [20, 260]" time="0.0002441">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: cad_st_depression_mm=50 mm makul aralık dışında [-10, 20]" time="0.0002223">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: creatinine_mgdl=40 mg/dL makul aralık dışında [0.2, 15]" time="0.0002227">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: dbp_1_mmhg=310 mmHg makul aralık dışında [30, 150]" time="0.0002005">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: dbp_2_mmhg=310 mmHg makul aralık dışında [30, 150]" time="0.0001916">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: dbp_3_mmhg=310 mmHg makul aralık dışında [30, 150]" time="0.0020118">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: fev1_pre_ml=14010 mL makul aralık dışında [200, 7000]" time="0.0002153">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: fvc_pre_ml=18010 mL makul aralık dışında [300, 9000]" time="0.0001411">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: ggt_ul=4010 U/L makul aralık dışında [1, 2000]" time="0.0001373">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: glucose_fasting_mgdl=1610 mg/dL makul aralık dışında [30, 800]" time="0.0001321">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: glucose_serum_mgdl=1610 mg/dL makul aralık dışında [30, 800]" time="0.000137">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: hba1c_pct=46 % makul aralık dışında [3.0, 18.0]" time="0.0001229">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: hdl_mgdl=410 mg/dL makul aralık dışında [5, 200]" time="0.0001189">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: height_cm=470 cm makul aralık dışında [100, 230]" time="0.0001218">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: hemoglobin_gdl=54 g/dL makul aralık dışında [3, 22]" time="0.0001185">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: mcv_fl=290 fL makul aralık dışında [50, 140]" time="0.0001207">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: platelets_k_ul=3010 10^3/µL makul aralık dışında [10, 1500]" time="0.0001165">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: rbc_m_ul=28 10^6/µL makul aralık dışında [1.0, 9.0]" time="0.0001177">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: rdw_pct=80 % makul aralık dışında [8, 35]" time="0.0001181">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: rip3_pgml=10010 pg/mL makul aralık dışında [0, 5000]" time="0.000117">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: sbp_1_mmhg=530 mmHg makul aralık dışında [70, 260]" time="0.0020015">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: sbp_2_mmhg=530 mmHg makul aralık dışında [70, 260]" time="0.0002336">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: sbp_3_mmhg=530 mmHg makul aralık dışında [70, 260]" time="0.0002138">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: tg_mgdl=10010 mg/dL makul aralık dışında [10, 5000]" time="0.0002063">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: total_chol_mgdl=1210 mg/dL makul aralık dışında [50, 600]" time="0.0002131">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: tutarsız okuma 1: sistolik (80) ≤ diyastolik (90)" time="0.0005446">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: tutarsız spirometri: FEV1 &gt; FVC" time="0.0004313">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: uric_acid_mgdl=50 mg/dL makul aralık dışında [0.5, 20]" time="0.0002085">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: urine_albumin_mgl=20010 mg/L makul aralık dışında [0.1, 10000]" time="0.0001956">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: urine_creatinine_mgdl=1210 mg/dL makul aralık dışında [5, 600]" time="0.0002263">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: waist_cm=410 cm makul aralık dışında [40, 200]" time="0.0002424">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: wbc_k_ul=210 10^3/µL makul aralık dışında [0.5, 100]" time="0.0026731">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: weight_kg sayısal olmalı" time="0.0003314">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: weight_kg: desteklenmeyen birim &apos;stone&apos; (kayıtlı birim &apos;kg&apos;)" time="0.000211">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; alan hatası sade: weight_kg=610 kg makul aralık dışında [25, 300]" time="0.0002059">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; kilo aralık hatası alan etiketinden ortak kalıpla" time="0.0003091">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; yüzde aralığı Türkçe biçimde" time="0.0002128">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; birim dönüşüm notu sade: ok ve işlem kodu yok" time="0.0024231">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; Phase L2: tüm form alanlarının kısa adı var; aralık mesajı soru biçimli değil ve kısa" time="0.0120465">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; gebelik &quot;bilmiyorum&quot; metni" time="0.0002636">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; model girdi aralığı satırı, sade yaş satırı varken ana listede gösterilmez" time="0.0037176">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; model girdi aralığı tek nedense sade biçimde gösterilir" time="0.0041062">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; tanınmayan teknik metin genel sade satıra düşer" time="0.0012084">
+        </testcase>
+        <testcase classname="src/lib/plain.test.ts" name="sade gerekçe metinleri &gt; isTechnical kendisi doğru ayırır" time="0.0002334">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/ui.test.tsx" timestamp="2026-12-14T18:28:36.334Z" hostname="LAPTOP-V013QBHO" tests="5" failures="0" errors="0" skipped="0" time="4.5007329">
+        <testcase classname="src/lib/ui.test.tsx" name="terim sözlüğü — tek kaynak app_config &gt; sözlük terimleri kaynak kodda sabit metin olarak yok" time="0.1590889">
+        </testcase>
+        <testcase classname="src/lib/ui.test.tsx" name="terim sözlüğü — tek kaynak app_config &gt; sözlükteki terim değişirse arayüz değişir (panel ve sonuç kartı)" time="1.6535479">
+        </testcase>
+        <testcase classname="src/lib/ui.test.tsx" name="terim sözlüğü — tek kaynak app_config &gt; yardımcılar: term / nextStep / humanize" time="0.0072009">
+        </testcase>
+        <testcase classname="src/lib/ui.test.tsx" name="sade dil — form &gt; görünen etiket ve yardım metinlerinde kaynak değişken kodu yok; her alanda &quot;?&quot; teknik ayrıntı" time="1.3369733">
+        </testcase>
+        <testcase classname="src/lib/ui.test.tsx" name="sade dil — form &gt; hiçbir ekranda eksik metin anahtarı (⟦…⟧) yok" time="1.3411916">
+        </testcase>
+    </testsuite>
+</testsuites>

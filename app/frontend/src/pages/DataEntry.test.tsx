@@ -196,7 +196,7 @@ describe('analiz seçimine göre alan filtreleme (backend gerekli alan listesi)'
     mockFetch({ elig: () => eligFull });
     const u = userEvent.setup();
     renderApp();
-    // Phase L: ilk açılışta varsayılan seçim (ana + araştırma modülü); "Seçimi temizle" ile panel boşalır
+    // Phase L: ilk açılışta varsayılan seçim (Phase LI: yalnız ana modüller); "Seçimi temizle" ile panel boşalır
     await u.click(await screen.findByTestId('select-none'));
     expect(await screen.findByTestId('panel-empty')).toBeInTheDocument();
     await selectOnly(u, ['liver_fibrosis', 'osteoporosis']);
@@ -238,12 +238,13 @@ describe('sihirbaz gezinme', () => {
     expect(screen.getByTestId('wizard-back')).toBeDisabled();
   });
 
-  it('ilk açılışta yalnız ana modüller + araştırma modülü seçili; örnek profil seçimi değiştirmez; seçim yokken "Tümü"nü seçer', async () => {
+  it('ilk açılışta yalnız ana modüller seçili (Phase LI: osteoporoz seçili DEĞİL ama listede); örnek profil seçimi değiştirmez; seçim yokken "Tümü"nü seçer', async () => {
     mockFetch();
     const u = userEvent.setup();
     renderApp();
-    expect(await screen.findByTestId('selected-count')).toHaveTextContent('3 analiz seçildi');
-    for (const k of ['af', 'liver_fibrosis', 'osteoporosis']) expect(screen.getByTestId(`select-${k}`)).toBeChecked();
+    expect(await screen.findByTestId('selected-count')).toHaveTextContent('2 analiz seçildi');
+    for (const k of ['af', 'liver_fibrosis']) expect(screen.getByTestId(`select-${k}`)).toBeChecked();
+    expect(screen.getByTestId('select-osteoporosis')).not.toBeChecked();
     expect(screen.getByTestId('select-diabetes')).not.toBeChecked();
     expect(screen.getByTestId('group-deneysel').tagName).toBe('DETAILS');
     expect((screen.getByTestId('group-deneysel') as HTMLDetailsElement).open).toBe(false);
@@ -252,7 +253,7 @@ describe('sihirbaz gezinme', () => {
     expect(screen.getByTestId('needs-af')).toHaveTextContent('EKG kaydı gerekir');
     expect(screen.getByTestId('needs-liver_fibrosis')).toHaveTextContent('Kan tahlili gerekir');
     await u.click(screen.getByTestId('profile-fibrosis_ready'));
-    expect(screen.getByTestId('selected-count')).toHaveTextContent('3 analiz seçildi');
+    expect(screen.getByTestId('selected-count')).toHaveTextContent('2 analiz seçildi');
     await u.click(screen.getByTestId('select-none'));
     await u.click(screen.getByTestId('profile-fibrosis_ready'));
     expect(screen.getByTestId('selected-count')).toHaveTextContent('9 analiz seçildi');

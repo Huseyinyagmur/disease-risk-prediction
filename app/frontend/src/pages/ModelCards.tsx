@@ -1,5 +1,5 @@
 import { sortByModule } from '../components/RoutingPanel';
-import { Collapsible, EvidenceBadges, EvidenceTable, ModulePill, PageTitle, TechDetails } from '../components/ui';
+import { Collapsible, EvidenceBadges, EvidenceTable, ModelNote, ModulePill, PageTitle, TechDetails } from '../components/ui';
 import { fieldLabel } from '../lib/form';
 import { modelName, t } from '../lib/ui';
 import { useSession } from '../state/session';
@@ -27,6 +27,7 @@ export function ModelCards() {
               <ModulePill label={m.module_label} />
               {!m.enabled && <span className="rounded bg-rose-100 px-2 text-xs text-rose-800">devre dışı</span>}
             </header>
+            <ModelNote schema={schema} modelId={m.model_id} />
             <dl className="space-y-1 text-xs">
               <div><dt className="inline font-medium">Hedef: </dt><dd className="inline">{m.target_definition}</dd></div>
               <div><dt className="inline font-medium">Veri / popülasyon: </dt><dd className="inline">{m.population}</dd></div>

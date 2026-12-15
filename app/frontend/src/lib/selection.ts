@@ -36,7 +36,7 @@ export function fieldsForSelection(schema: Schema, models: ModelInfo[], selected
   return out;
 }
 
-/** Phase L: varsayılan seçim — modül etiketi app_config > ui.default_selected_module_labels içinde olan analizler. */
+/** Phase L/LI: varsayılan seçim — modül etiketi app_config > ui.default_selected_module_labels içinde olan analizler. */
 export function defaultSelection(schema: Schema, models: ModelInfo[]): string[] {
   const labels = new Set(schema.ui?.default_selected_module_labels ?? []);
   return analysisOptions(models).filter((o) => labels.has(o.moduleLabel)).map((o) => o.diseaseKey);

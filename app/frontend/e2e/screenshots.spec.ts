@@ -102,7 +102,7 @@ test.describe('@screenshots', () => {
     test.setTimeout(240_000);
     await page.goto('/');
     await page.getByTestId('start').click();
-    await expect(page.getByTestId('selected-count')).toContainText('3 analiz');
+    await expect(page.getByTestId('selected-count')).toContainText('2 analiz');
     await loadProfile(page, 'fibrosis_ready');
     await page.getByTestId('wizard-next').click();
     await expectPanel(page, 'fibrosis_final', 'READY');

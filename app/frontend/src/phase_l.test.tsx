@@ -17,6 +17,7 @@ describe('madde 5: canlı panel eski yanıtı göstermez', () => {
     mockFetch({ elig: (f) => (Object.keys(f).length ? eligFull : eligEmpty) });
     const u = userEvent.setup();
     renderApp();
+    await u.click(await screen.findByTestId('select-osteoporosis')); // Phase LI: varsayılan seçili değil
     await u.click(await screen.findByTestId('profile-fibrosis_ready'));
     await waitFor(() => expect(screen.getByTestId('panel-fibrosis_final')).toHaveAttribute('data-state', 'READY'));
     await u.click(screen.getByTestId('clear-form'));
@@ -43,11 +44,11 @@ describe('madde 5: canlı panel eski yanıtı göstermez', () => {
   });
 });
 
-async function toResults(only3 = false) {
+async function toResults(onlyDefault = false) {
   mockFetch({ elig: () => eligFull, predict: () => ({ status: 200, body: predictFull }) });
   const u = userEvent.setup();
   renderApp();
-  if (!only3) await u.click(await screen.findByTestId('select-all'));
+  if (!onlyDefault) await u.click(await screen.findByTestId('select-all'));
   else await screen.findByTestId('analysis-select');
   await u.click(screen.getByTestId('submit'));
   await screen.findByTestId('results-summary');
@@ -65,9 +66,9 @@ describe('madde 6: sonuç özeti şeridi', () => {
     expect(document.getElementById('card-fibrosis_final')).not.toBeNull();
   });
 
-  it('varsayılan seçimle (3 analiz) özet yalnız seçilenleri sayar', async () => {
+  it('varsayılan seçimle (Phase LI: 2 analiz) özet yalnız seçilenleri sayar', async () => {
     await toResults(true);
-    expect(screen.getByTestId('summary-line')).toHaveTextContent('3 analiz: 2 eşik altı, 1 EKG kaydı bekliyor');
+    expect(screen.getByTestId('summary-line')).toHaveTextContent('2 analiz: 1 eşik altı, 1 EKG kaydı bekliyor');
   });
 
   it('kartta sonuç kutusu durum simgesi taşır; ikincil bilgiler kapalı', async () => {

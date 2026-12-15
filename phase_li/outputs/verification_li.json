@@ -1,0 +1,35 @@
+{
+ "n_before": 159059,
+ "n_after": 159061,
+ "changed": [
+  "README.md",
+  "app/backend/config/app_config.json",
+  "app/frontend/e2e/a11y.spec.ts",
+  "app/frontend/e2e/helpers.ts",
+  "app/frontend/e2e/mobile.spec.ts",
+  "app/frontend/e2e/privacy.spec.ts",
+  "app/frontend/e2e/screenshots.spec.ts",
+  "app/frontend/src/api/types.ts",
+  "app/frontend/src/components/ResultCard.tsx",
+  "app/frontend/src/components/ui.tsx",
+  "app/frontend/src/lib/selection.ts",
+  "app/frontend/src/pages/DataEntry.test.tsx",
+  "app/frontend/src/pages/ModelCards.tsx",
+  "app/frontend/src/phase_l.test.tsx",
+  "app/frontend/src/phase_l2.test.tsx",
+  "app/frontend/src/state/session.tsx",
+  "app/frontend/src/test/fixtures/schema.json",
+  "app/frontend/src/test/helpers.tsx"
+ ],
+ "deleted": [],
+ "added": [
+  "app/backend/tests/test_phase_li.py",
+  "app/frontend/src/phase_li.test.tsx"
+ ],
+ "changed_outside": [],
+ "deleted_outside": [],
+ "added_outside": [],
+ "backend_code_changed": [],
+ "joblib_changed": [],
+ "ok": true
+}

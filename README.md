@@ -243,13 +243,13 @@ Adım adım kılavuz ve sık hatalar: [app/docs/INSTALL.md](app/docs/INSTALL.md)
 
 ## Testler
 
-| paket | sonuç (Phase XLVII sonu) |
+| paket | sonuç (Phase LI, 2026-12-14) |
 |---|---|
-| Backend pytest (birim dönüşümleri, 46 dönüşüm, parity, gizlilik, AF uçtan uca, senaryolar) | 327 geçti, 5 strict-xfail (onaylı BMI dönem hassasiyeti sınırlılığı), 0 hata |
-| Vitest + React Testing Library (sihirbaz, analiz seçimine göre alan filtreleme, terim sözlüğü, sade dil) | 54/54 |
-| Playwright uçtan uca (canlı backend): normal, eksik, birim hatası, kapsam dışı (AF ve fibrozis), gizlilik, mobil yerleşim (375/768/1440 px), axe erişilebilirlik + klavye | 27/27 (axe: 24 taramada ihlal 0) |
+| Backend pytest (birim dönüşümleri, 46 dönüşüm, parity, gizlilik, AF uçtan uca, senaryolar) | 490 geçti, 5 strict-xfail (onaylı BMI yuvarlama ve osteoporoz yaş sınırı sınırlılığı; eşiğe çok yakın değerlerde karar değişebilir), 0 hata |
+| Vitest + React Testing Library (sihirbaz, analiz seçimine göre alan filtreleme, terim sözlüğü, sade dil) | 241/241 |
+| Playwright uçtan uca (canlı backend): normal, eksik, birim hatası, kapsam dışı (AF ve fibrozis), gizlilik, mobil yerleşim (375/768/1440 px), axe erişilebilirlik + klavye | 40/40 (axe: 30 taramada ihlal 0) |
 
-Raporlar: [phase_xliv/03_tests.md](phase_xliv/03_tests.md), [phase_xlv/02_tests.md](phase_xlv/02_tests.md), [phase_xlvi/PHASE_XLVI_REPORT.md](phase_xlvi/PHASE_XLVI_REPORT.md), [phase_xlvii/PHASE_XLVII_REPORT.md](phase_xlvii/PHASE_XLVII_REPORT.md).
+Raporlar: [phase_xliv/03_tests.md](phase_xliv/03_tests.md), [phase_xlv/02_tests.md](phase_xlv/02_tests.md), [phase_xlvi/PHASE_XLVI_REPORT.md](phase_xlvi/PHASE_XLVI_REPORT.md), [phase_xlvii/PHASE_XLVII_REPORT.md](phase_xlvii/PHASE_XLVII_REPORT.md), [phase_li/PHASE_LI_REPORT.md](phase_li/PHASE_LI_REPORT.md).
 
 ## Depo içeriği
 

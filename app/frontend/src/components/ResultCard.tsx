@@ -3,7 +3,7 @@ import { fieldLabel } from '../lib/form';
 import { displayReasons } from '../lib/plain';
 import { needsEcg, RESULT_LOOK, resultKey } from '../lib/status';
 import { humanize, modelName, nextStep, outcomeOf, t, term } from '../lib/ui';
-import { Collapsible, EvidenceBadges, EvidenceTable, ModulePill, TechDetails } from './ui';
+import { Collapsible, EvidenceBadges, EvidenceTable, ModelNote, ModulePill, TechDetails } from './ui';
 
 /** Karar metni terim sözlüğünden (app_config > ui.terms_tr): OK → decision terimi, diğer durumlar → result terimi.
  * Phase L: renk sınıfı lib/status.ts (tek kaynak). */
@@ -58,6 +58,8 @@ export function ResultCard({ r, info, schema, experimental, onEcg }: Props) {
         <p className="text-sm font-semibold text-indigo-900">{t(schema, 'what_to_do')}</p>
         <p className="text-base">{nextStep(schema, r.disease_key, outcome)}</p>
       </div>
+
+      <ModelNote schema={schema} modelId={r.model_id} />
 
       {(r.warnings ?? []).map((w, i) => (
         <p key={i} role="alert" data-testid="target-warning" className="mb-3 rounded border border-orange-700 bg-orange-50 p-2 text-sm text-orange-950">

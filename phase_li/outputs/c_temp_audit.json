@@ -1,0 +1,50 @@
+{
+ "scenarios": {
+  "basarili": {
+   "http": 200,
+   "status": "OK",
+   "temp_left": []
+  },
+  "kesik_dat": {
+   "http": 200,
+   "status": "ABSTAIN",
+   "temp_left": []
+  },
+  "bozuk_hea": {
+   "http": 200,
+   "status": "ABSTAIN",
+   "temp_left": []
+  },
+  "buyuk_dat_3MB": {
+   "http": 413,
+   "status": null,
+   "temp_left": []
+  },
+  "basarili_2": {
+   "http": 200,
+   "status": "OK",
+   "temp_left": []
+  }
+ },
+ "files_seen_inside_hr_af": [
+  "hr_af_*\\00691_hr.dat",
+  "hr_af_*\\00691_hr.hea",
+  "hr_af_*\\work\\rec.json",
+  "hr_af_*\\work\\rec.log",
+  "hr_af_*\\work\\rec.m",
+  "hr_af_*\\work\\rec.mat",
+  "hr_af_*\\work\\rec_input.mat"
+ ],
+ "files_seen_outside_hr_af": [],
+ "temp_left_at_end": [],
+ "watched_dirs_changed": {
+  "ecgdeli_kaynak_ve_cwd": [],
+  "octave": [],
+  "phase26_compat": [],
+  "phase28_pipeline": [],
+  "app_backend": []
+ },
+ "home_new_entries": [],
+ "server_log_marker_hits": [],
+ "server_log_lines": 4
+}

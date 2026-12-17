@@ -135,7 +135,7 @@ def test_context_labels_closed_vocabulary(service):
         dict(disease_key=MARK, outcome='ESIK_USTU'),
         dict(disease_key='anemia', outcome=MARK_NUM),
     ], a.disease_names, a.field_label)
-    assert labels[0] == 'Karaciğer fibrozisi (sertleşme): eşik üstü'
+    assert labels[0] == 'Karaciğer sertliği (LSM ≥ 8 kPa): eşik üstü'  # Phase LII ad değişikliği
     assert labels[1].startswith('Osteoporoz (kemik erimesi): sonuç üretilmedi — eksik: ')
     assert len(labels) == 2
     flat = ' '.join(labels)
@@ -301,7 +301,7 @@ def test_privacy_no_logs_no_disk_raw_values_ignored(client, fake, caplog, capsys
     # ham değerler LLM bağlamına ve gömme sorgusuna girmez (sayı maskelendi; 'fields' ve fazladan anahtarlar yok sayıldı)
     sent = json.dumps(fake.ollama.messages, ensure_ascii=False) + ' '.join(fake.ollama.embed_inputs)
     assert MARK_NUM not in sent and 'smoking_status' not in sent and 'alt_ul' not in sent
-    assert 'Karaciğer fibrozisi (sertleşme): eşik üstü' in sent
+    assert 'Karaciğer sertliği (LSM ≥ 8 kPa): eşik üstü' in sent  # Phase LII ad değişikliği
     after = {os.path.join(d, f) for d, ds, fs in os.walk(BACKEND) for f in fs if '.venv' not in d and '__pycache__' not in d}
     assert after == before
     st = client.get('/health').json()
@@ -372,6 +372,13 @@ def test_internal_kb_docs_up_to_date(tmp_path):
     m.build_internal(tmp_path)
     cur = {p.name: p.read_bytes() for p in (ASSIST_DIR / 'kb' / 'internal').glob('*.md')}
     new = {p.name: p.read_bytes() for p in tmp_path.glob('*.md')}
+    # Phase LII: arayüzde fibrosis_final adı "Karaciğer sertliği (LSM ≥ 8 kPa)" oldu; asistanın KB'si kilitli olduğu için
+    # yeniden üretilmedi. Yalnız bu belgelenmiş ad eşlemesi geri çevrilir; başka her fark testi düşürür.
+    kb_locked_names = [('karaciğer sertliği (LSM ≥ 8 kPa) "ana modül"'.encode(), 'karaciğer fibrozisi "ana modül"'.encode()),
+                       ('Karaciğer sertliği (LSM ≥ 8 kPa)'.encode(), 'Karaciğer fibrozisi (sertleşme)'.encode())]
+    for k in new:
+        for a, b in kb_locked_names:
+            new[k] = new[k].replace(a, b)
     assert set(cur) == set(new)
     assert [k for k in cur if cur[k] != new[k]] == []
 

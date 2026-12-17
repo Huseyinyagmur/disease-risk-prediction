@@ -1,0 +1,418 @@
+{
+  "config": {
+    "configFile": "C:\\Bitirme\\HealthRisk_AI_Research_V2\\phase_lii\\scripts\\demo_e2e\\playwright.demo.config.ts",
+    "rootDir": "C:/Bitirme/HealthRisk_AI_Research_V2/phase_lii/scripts/demo_e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Bitirme\\HealthRisk_AI_Research_V2\\phase_lii\\results\\demo_playwright/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Bitirme/HealthRisk_AI_Research_V2/phase_lii/results/demo_playwright/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Bitirme/HealthRisk_AI_Research_V2/phase_lii/scripts/demo_e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.demo\\.ts$/"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.52.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "live_demo.demo.ts",
+      "file": "live_demo.demo.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "D0 ortam: /health — AF hattı çalışabilir, asistan etkin",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 879,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:19:33.445Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-b7e6ff550a882d95a07d",
+          "file": "live_demo.demo.ts",
+          "line": 104,
+          "column": 5
+        },
+        {
+          "title": "D1 AF örneği 00691 → eşik üstü + 10 ölçüm",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16918,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:19:34.464Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-69bf883fc62450972740",
+          "file": "live_demo.demo.ts",
+          "line": 113,
+          "column": 5
+        },
+        {
+          "title": "D2 sinüs ritmi 00165 → eşik altı",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16965,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:19:51.389Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-78be774429e8376bb671",
+          "file": "live_demo.demo.ts",
+          "line": 129,
+          "column": 5
+        },
+        {
+          "title": "D3 kısa EKG (5 sn) → Karar verilemez, 10 sn / 5000 örnek gerekçesi",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 775,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:20:08.360Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-a451ccea0eed47161b9a",
+          "file": "live_demo.demo.ts",
+          "line": 142,
+          "column": 5
+        },
+        {
+          "title": "D4 eksik tahlil: yalnız karaciğer sertliği, HbA1c boş → Eksik bilgi + alan adı",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1966,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:20:09.139Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-cf8046df83b53f68633b",
+          "file": "live_demo.demo.ts",
+          "line": 161,
+          "column": 5
+        },
+        {
+          "title": "D5 osteoporoz varsayılan seçili değil; 45 yaş → kapsam dışı + gerekçe",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1221,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:20:11.110Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-794a3cb547f9db42aedb",
+          "file": "live_demo.demo.ts",
+          "line": 177,
+          "column": 5
+        },
+        {
+          "title": "D6 osteoporoz 62 yaş kadın → erkek notu + 80 yaş notu; 85 yaş",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3137,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:20:12.335Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-32a513ae43bff7965c0f",
+          "file": "live_demo.demo.ts",
+          "line": 210,
+          "column": 5
+        },
+        {
+          "title": "D7 asistan: eşik üstü açıklaması (kaynaklı), ilaç → ret, acil → 112",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 780000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26172,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:20:15.476Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-f1634dd0f5cffb5ce79e",
+          "file": "live_demo.demo.ts",
+          "line": 229,
+          "column": 5
+        },
+        {
+          "title": "D8 Ollama durdurulur → form ve AF çalışır, asistan kullanılamıyor; sonra yeniden başlatılır",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 420000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 38816,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:20:41.653Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-a469c5fd6dfecf6bc246",
+          "file": "live_demo.demo.ts",
+          "line": 251,
+          "column": 5
+        },
+        {
+          "title": "R rapor görüntüleri: karaciğer sertliği sonuç kartı (LSM adı ve notu)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 972,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-17T15:21:20.476Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "426c3b5cfaa9b573011f-43f6c1c9022cd2ae7087",
+          "file": "live_demo.demo.ts",
+          "line": 284,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-17T15:19:31.638Z",
+    "duration": 109904.144,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

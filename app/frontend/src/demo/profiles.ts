@@ -38,8 +38,8 @@ const commonHistory: FormValues = {
 export const DEMO_PROFILES: DemoProfile[] = [
   {
     id: 'fibrosis_ready',
-    title: 'Fibrozis için çalışabilir profil',
-    description: '58 yaş erkek; form + karaciğer laboratuvarları tam. Fibrozis modeli "Çalışabilir" olmalı.',
+    title: 'Karaciğer sertliği için çalışabilir profil',
+    description: '58 yaş erkek; form + karaciğer laboratuvarları tam. Karaciğer sertliği modeli "Çalışabilir" olmalı.',
     values: {
       age_years: n(58),
       sex: b('male'),

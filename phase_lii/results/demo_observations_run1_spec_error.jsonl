@@ -1,0 +1,13 @@
+{"id":"D0","zaman":"2026-12-17T15:10:53.157Z","beklenen":"AF pipeline enabled, asistan enabled","gozlenen":"status=ok af=true asistan=true","ok":true}
+{"id":"D9/D0","zaman":"2026-12-17T15:10:53.168Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D1","zaman":"2026-12-17T15:11:10.460Z","beklenen":"eşik üstü; 10 EKG ölçümü","gozlenen":"ESIK_USTU; ölçüm satırı 10","ok":true}
+{"id":"D9/D1","zaman":"2026-12-17T15:11:10.465Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D2","zaman":"2026-12-17T15:11:26.432Z","beklenen":"eşik altı","gozlenen":"ESIK_ALTI","ok":true}
+{"id":"D9/D2","zaman":"2026-12-17T15:11:26.436Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D3","zaman":"2026-12-17T15:11:27.326Z","beklenen":"Karar verilemez; gerekçe 10 sn / 5000 örnek","gozlenen":"karar=\"?Sonuç üretilmedi\" gerekçe=\"Neden sonuç üretilmedi?Kayıt 10 saniyeden kısa; bu analiz en az 10 saniyelik kayıt gerektirir.\" teknik içerir 2500/5000=true/true","ok":true}
+{"id":"D9/D3","zaman":"2026-12-17T15:11:27.331Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D4","zaman":"2026-12-17T15:11:29.541Z","beklenen":"Panelde \"Eksik bilgi\" + \"HbA1c\"","gozlenen":"panel=\"Eksik bilgi: HbA1c (3 aylık şeker ortalaması)\" | durum metni içerir \"Eksik bilgi\"=true","ok":true}
+{"id":"D9/D4","zaman":"2026-12-17T15:11:29.544Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D5","zaman":"2026-12-17T15:11:30.825Z","beklenen":"osteoporoz varsayılan seçili değil; 45 yaş → kapsam dışı + gerekçe","gozlenen":"varsayılan seçili=false; panel=\"Bu analiz size uygun değil: Bu analiz yalnız 50 yaş ve üstündeki kişiler için geliştirildi (girdiğiniz yaş: 45).\"","ok":true}
+{"id":"D9/D5","zaman":"2026-12-17T15:11:30.837Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D9/D6","zaman":"2026-12-17T15:16:31.093Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}

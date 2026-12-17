@@ -1,0 +1,13 @@
+# Phase LII-B3: asistan KB'sinde (kilitli, DEĞİŞTİRİLMEDİ) eski fibrozis adlandırması geçen satırlar
+# arama: 'Karaciğer fibrozisi (sertleşme)' | 'karaciğer fibrozisi' (büyük/küçük harf duyarsız); chunks.jsonl yalnız sayılır
+kb/internal/int_about.md:23:- Modül etiketi: AF ve karaciğer fibrozisi "ana modül", osteoporoz "araştırma modülü", diğerleri "deneysel"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.
+kb/internal/int_analyses.md:16:## Karaciğer fibrozisi (sertleşme)
+kb/internal/int_evidence.md:30:## Karaciğer fibrozisi (sertleşme) — kanıt düzeyi
+kb/internal/int_next_steps.md:30:## Karaciğer fibrozisi (sertleşme) — eşik üstü
+kb/internal/int_next_steps.md:32:Karaciğer fibrozisi (sertleşme) analizinde, eşik üstü sonuçta: Karaciğer elastografisi (FibroScan) için hekiminize danışın.
+kb/internal/mc_fibrosis_final.md:3:title: Model kartı — Karaciğer fibrozisi (LSM ≥ 8 kPa) (`fibrosis_final`)
+kb/internal/mc_fibrosis_final.md:11:# Model kartı — Karaciğer fibrozisi (LSM ≥ 8 kPa) (`fibrosis_final`)
+kb/internal/mc_fibrosis_final.md:18:| hastalık / hedef | Karaciğer fibrozisi (LSM ≥ 8 kPa) |
+assistant_config.json:21:  "refuse_scope": "Üzgünüm, bu soru kapsamım dışında. Yalnız bu uygulamadaki analizler, sonuç kartlarındaki terimler ve kapsamdaki hastalıklar (AF, karaciğer fibrozisi, osteoporoz, diyabet, böbrek hastalığı, hipertansiy
+
+kb/index/chunks.jsonl eşleşen parça sayısı: 16

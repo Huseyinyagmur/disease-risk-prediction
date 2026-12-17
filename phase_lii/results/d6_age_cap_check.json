@@ -1,0 +1,38 @@
+{
+ "model": "osteo_final",
+ "transform": "age_cap80",
+ "satirlar": [
+  {
+   "girilen_yas": 62,
+   "modele_giden_age": 62.0,
+   "durum": "OK",
+   "sinif": "ESIK_ALTI"
+  },
+  {
+   "girilen_yas": 79,
+   "modele_giden_age": 79.0,
+   "durum": "OK",
+   "sinif": "ESIK_USTU"
+  },
+  {
+   "girilen_yas": 80,
+   "modele_giden_age": 80.0,
+   "durum": "OK",
+   "sinif": "ESIK_USTU"
+  },
+  {
+   "girilen_yas": 85,
+   "modele_giden_age": 80.0,
+   "durum": "OK",
+   "sinif": "ESIK_USTU"
+  },
+  {
+   "girilen_yas": 89,
+   "modele_giden_age": 80.0,
+   "durum": "OK",
+   "sinif": "ESIK_USTU"
+  }
+ ],
+ "ayni_sinif_80_85_89": true,
+ "sonuc": true
+}

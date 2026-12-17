@@ -1,0 +1,164 @@
+{
+    "status": "ok",
+    "started_utc": "2026-12-17T14:47:05Z",
+    "phase": "XLIV",
+    "schema_version": "2.0",
+    "registry": {
+        "files": {
+            "phase_xliii/registry/models.json": "5d2b88a012366f1541fc31dea37bb4781ba1a9e90e9ba882a5c48ef6b5d1c64f",
+            "phase_xliii/registry/input_schema.json": "70b9a9e8cda7347676325b150400b9a41ba1b3189d1eb07ca794e9eee058f350",
+            "phase_xliv/registry/input_schema_v2.json": "01f0241abf628ffd49a0ce32a49378eeda58179a12974f84fed9acd112900a79"
+        },
+        "problems": []
+    },
+    "packages": {
+        "installed": {
+            "python": "3.13.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.1",
+            "scipy": "1.16.3",
+            "sklearn": "1.8.0",
+            "imblearn": "0.14.2",
+            "joblib": "1.5.3",
+            "lightgbm": "4.7.0",
+            "xgboost": "3.4.1",
+            "catboost": "1.2.10"
+        },
+        "expected": {
+            "python": "3.13.3",
+            "numpy": "2.2.6",
+            "pandas": "2.3.1",
+            "scipy": "1.16.3",
+            "sklearn": "1.8.0",
+            "imblearn": "0.14.2",
+            "joblib": "1.5.3",
+            "lightgbm": "4.7.0",
+            "xgboost": "3.4.1",
+            "catboost": "1.2.10"
+        },
+        "ok": true
+    },
+    "runtime": {
+        "mode": "in_process_app_venv",
+        "evidence": "phase_xliv/results/env_equivalence.json \u00e2\u20ac\u201d 13/13 model, 200 sentetik girdide kay\u00c4\u00b1tl\u00c4\u00b1 venv ile app venv aras\u00c4\u00b1nda |\u00ce\u201d| = 0 (bit d\u00c3\u00bczeyinde ayn\u00c4\u00b1). Ayr\u00c4\u00b1 s\u00c3\u00bcre\u00c3\u00a7/venv gerekmedi.",
+        "expected_packages_mismatch_policy": "Paket s\u00c3\u00bcr\u00c3\u00bcm\u00c3\u00bc beklenenden farkl\u00c4\u00b1ysa t\u00c3\u00bcm modeller devre d\u00c4\u00b1\u00c5\u0178\u00c4\u00b1 (e\u00c5\u0178de\u00c4\u0178erlik yaln\u00c4\u00b1z bu s\u00c3\u00bcr\u00c3\u00bcmlerde g\u00c3\u00b6sterildi)."
+    },
+    "models": [
+        {
+            "model_id": "af_S4_DEVICE",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "cad_DEVICE",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "dm_A",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "dm_B",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "anemia_LR16",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "copd_S4_DEVICE",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "htn_M1",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "fibrosis_final",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "osteo_final",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "ckd_A",
+            "enabled": true,
+            "problems": []
+        },
+        {
+            "model_id": "ckd_B",
+            "enabled": true,
+            "problems": []
+        }
+    ],
+    "disabled_models": [],
+    "af_pipeline": {
+        "enabled": true,
+        "pipeline_version": "AF-ECGDELI-OCTAVE-v1",
+        "lock_file": "phase_xxviii/config/af_pipeline_lock.json",
+        "problems": [],
+        "timeout_seconds": 60.0,
+        "pre_step": {
+            "name": "ilk 10 sn penceresi (read_first10s)",
+            "source_file": "phase_xxxiii/scripts/t3_extract.py",
+            "source_file_sha256": "2abc9e677a6ac6760e03bdb25a272d3b4a898676c08e5bfe117e58932a293dca",
+            "source_function_sha256": "4818ea0622a496813d388143c41725582685c396ed4a70a40f3bb3f01dfd8471",
+            "also_identical_logic": "phase_xxix/scripts/t3_extract.py",
+            "placement": "kilitli pipeline \u00c3\u00b6ncesi; kilit dosyas\u00c4\u00b1 de\u00c4\u0178i\u00c5\u0178medi"
+        }
+    },
+    "clinical_probability_eligibility": false,
+    "note": "Yaln\u00c4\u00b1z localhost. Model olas\u00c4\u00b1l\u00c4\u00b1\u00c4\u0178\u00c4\u00b1 hi\u00c3\u00a7bir u\u00c3\u00a7 noktada d\u00c3\u00b6n\u00c3\u00bclmez.",
+    "request_stats": {
+        "/health": {
+            "count": 2,
+            "status_counts": {
+                "200": 2
+            },
+            "mean_seconds": 1.4962
+        }
+    },
+    "privacy": "\u00c4\u00b0stek g\u00c3\u00b6vdeleri ve sa\u00c4\u0178l\u00c4\u00b1k verileri hi\u00c3\u00a7bir log\u00e2\u20ac\u2122a yaz\u00c4\u00b1lmaz ve diske saklanmaz. Yaln\u00c4\u00b1z anonim saya\u00c3\u00a7lar (u\u00c3\u00a7 nokta ba\u00c5\u0178\u00c4\u00b1na istek say\u00c4\u00b1s\u00c4\u00b1, durum kodu say\u00c4\u00b1s\u00c4\u00b1, toplam/ortalama s\u00c3\u00bcre) bellekte tutulur ve /health\u00e2\u20ac\u2122te d\u00c3\u00b6ner. /ecg/af y\u00c3\u00bcklemeleri yaln\u00c4\u00b1z i\u00c5\u0178lem s\u00c3\u00bcresince ge\u00c3\u00a7ici klas\u00c3\u00b6rde bulunur ve yan\u00c4\u00b1t \u00c3\u00b6ncesi silinir (kilitli Octave pipeline dosya giri\u00c5\u0178i ister).",
+    "assistant": {
+        "enabled": false,
+        "reason": "Ollama \u00c3\u00a7al\u00c4\u00b1\u00c5\u0178m\u00c4\u00b1yor veya eri\u00c5\u0178ilemiyor (http://127.0.0.1:11434)",
+        "ollama_url": "http://127.0.0.1:11434",
+        "local_only": true,
+        "chat_model": {
+            "name": "gemma3:4b",
+            "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+            "family": "gemma3",
+            "parameter_size": "3.9B",
+            "quantization": "Q4_K_M",
+            "license": "Gemma Terms of Use"
+        },
+        "embed_model": {
+            "name": "bge-m3:latest",
+            "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        },
+        "options": {
+            "temperature": 0,
+            "seed": 42,
+            "top_k": 1,
+            "top_p": 1.0,
+            "num_ctx": 8192,
+            "num_predict": 512
+        },
+        "index": {
+            "ok": true,
+            "n_chunks": 475,
+            "n_docs": 47
+        },
+        "stats": {}
+    },
+    "disclaimer": "Ara\u00c5\u0178t\u00c4\u00b1rma prototipidir; mevcut durum s\u00c4\u00b1n\u00c4\u00b1fland\u00c4\u00b1rmas\u00c4\u00b1 yapar, gelecek risk tahmini de\u00c4\u0178ildir; negatif sonu\u00c3\u00a7 hastal\u00c4\u00b1\u00c4\u0178\u00c4\u00b1 d\u00c4\u00b1\u00c5\u0178lamaz; tan\u00c4\u00b1 ve tedavi i\u00c3\u00a7in hekime ba\u00c5\u0178vurun."
+}

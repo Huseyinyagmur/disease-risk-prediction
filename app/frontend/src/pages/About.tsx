@@ -41,7 +41,7 @@ export function About() {
         <ul className="mt-1 list-disc space-y-1 pl-5">
           <li><strong>Canlı panel</strong>, girdikleriniz değiştikçe seçtiğiniz her analizin durumunu sunucudan sorar (durum terimleri yukarıdaki "Terimler" bölümündedir) ve eksik bilgileri ya da uygun olmama nedenini (ör. yaş aralığı, gebelik) gösterir. Birden fazla neden varsa ana satır kişiye özel nedeni gösterir, diğerleri altında <em>Ayrıca: …</em> olarak listelenir (ör. "Ayrıca: Octave/ECGDeli AF çalışma ortamı yok").</li>
           <li><strong>Kanıt düzeyleri ayrı tutulur:</strong> iç test, zamansal doğrulama ve bağımsız dış doğrulama ayrı rozet ve tablolarda gösterilir; çapraz doğrulama sonuçları kanıt olarak gösterilmez.</li>
-          <li><strong>Modül etiketi:</strong> AF ve karaciğer fibrozisi "ana modül", osteoporoz "araştırma modülü", diğerleri "deneysel"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.</li>
+          <li><strong>Modül etiketi:</strong> AF ve karaciğer sertliği (LSM ≥ 8 kPa) "ana modül", osteoporoz "araştırma modülü", diğerleri "deneysel"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.</li>
           <li><strong>Hedefi tanımlayan girdi uyarısı:</strong> hastalığı tanımlayan değer (ör. HbA1c, ölçülen yüksek tansiyon, hemoglobin, kreatinin) girilmişse model yerine doğrudan klinik eşik kullanılması gerektiği belirtilir.</li>
           <li><strong>Laboratuvarlı / laboratuvarsız modeller:</strong> diyabet ve böbrekte laboratuvar değerleri tamsa laboratuvarlı model, değilse form modeli kullanılır; hangisinin kullanıldığı kartta yazar.</li>
         </ul>

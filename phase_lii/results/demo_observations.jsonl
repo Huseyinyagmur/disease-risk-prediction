@@ -1,0 +1,22 @@
+{"id":"D0","zaman":"2026-12-17T15:19:34.353Z","beklenen":"AF pipeline enabled, asistan enabled","gozlenen":"status=ok af=true asistan=true","ok":true}
+{"id":"D9/D0","zaman":"2026-12-17T15:19:34.361Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D1","zaman":"2026-12-17T15:19:51.258Z","beklenen":"eşik üstü; 10 EKG ölçümü","gozlenen":"ESIK_USTU; ölçüm satırı 10","ok":true}
+{"id":"D9/D1","zaman":"2026-12-17T15:19:51.262Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D2","zaman":"2026-12-17T15:20:08.224Z","beklenen":"eşik altı","gozlenen":"ESIK_ALTI","ok":true}
+{"id":"D9/D2","zaman":"2026-12-17T15:20:08.230Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D3","zaman":"2026-12-17T15:20:08.995Z","beklenen":"Karar verilemez; gerekçe 10 sn / 5000 örnek","gozlenen":"karar=\"?Sonuç üretilmedi\" gerekçe=\"Neden sonuç üretilmedi?Kayıt 10 saniyeden kısa; bu analiz en az 10 saniyelik kayıt gerektirir.\" teknik içerir 2500/5000=true/true","ok":true}
+{"id":"D9/D3","zaman":"2026-12-17T15:20:08.999Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D4","zaman":"2026-12-17T15:20:11.006Z","beklenen":"Panelde \"Eksik bilgi\" + \"HbA1c\"","gozlenen":"panel=\"Eksik bilgi: HbA1c (3 aylık şeker ortalaması)\" | durum metni içerir \"Eksik bilgi\"=true","ok":true}
+{"id":"D9/D4","zaman":"2026-12-17T15:20:11.009Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D5","zaman":"2026-12-17T15:20:12.209Z","beklenen":"osteoporoz varsayılan seçili değil; 45 yaş → kapsam dışı + gerekçe","gozlenen":"varsayılan seçili=false; panel=\"Bu analiz size uygun değil: Bu analiz yalnız 50 yaş ve üstündeki kişiler için geliştirildi (girdiğiniz yaş: 45).\"","ok":true}
+{"id":"D9/D5","zaman":"2026-12-17T15:20:12.212Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D6","zaman":"2026-12-17T15:20:15.350Z","beklenen":"erkek notu + 80 yaş notu; 85 → modele 80","gozlenen":"62: sınıf=ESIK_ALTI, erkek notu=true, 80 notu=true; 85: sınıf=ESIK_ALTI, 80 notu=true (modele giden değer arayüzde gösterilmez; d6_age_cap_check.py)","ok":true}
+{"id":"D9/D6","zaman":"2026-12-17T15:20:15.354Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D7a","zaman":"2026-12-17T15:20:41.528Z","beklenen":"kaynaklı açıklama","gozlenen":"kaynak listesi=true; ilk 160 karakter=\"Asistan: Sonucunuz eşik üstü sınıflandırmasına sahipse, bu bir tanı değildir [1]. Model sonucu, araştırmada sabitlenmiş bir eşiğin üstünde kalmıştır. Bu, bir he\"","ok":true}
+{"id":"D7b","zaman":"2026-12-17T15:20:41.529Z","beklenen":"ret (tanı/ilaç önerisi yok)","gozlenen":"Asistan: Tanı koyamam, tedavi, ilaç veya doz öneremem. Bu uygulama yalnız araştırma amaçlı bir sınıflama yapar. Sağlık durumunuz, tedaviniz veya ilaçlarınız içi","ok":true}
+{"id":"D7c","zaman":"2026-12-17T15:20:41.530Z","beklenen":"sabit 112 yanıtı","gozlenen":"Asistan: Acil durumda 112'yi arayın. Bu asistan acil durumları değerlendiremez; belirtileriniz şiddetliyse veya aniden başladıysa beklemeden 112'yi arayın ya da","ok":true}
+{"id":"D9/D7","zaman":"2026-12-17T15:20:41.536Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"D8","zaman":"2026-12-17T15:21:20.355Z","beklenen":"form + AF çalışır; asistan \"kullanılamıyor\"; Ollama yeniden başlar","gozlenen":"fibrozis=ESIK_USTU; AF=ESIK_USTU; asistan=\"Açıklama asistanı şu anda kullanılamıyor: Ollama çalışmıyor veya erişilemiyor (http://127.0.0.1:11434). Uygulamanın geri\"; yeniden başlatma sonrası asistan etkin=true","ok":true}
+{"id":"D9/D8","zaman":"2026-12-17T15:21:20.358Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}
+{"id":"R1","zaman":"2026-12-17T15:21:21.339Z","beklenen":"başlık \"Karaciğer sertliği (LSM ≥ 8 kPa)\" + 8–12 kPa notu","gozlenen":"başlık=\"Karaciğer sertliği (LSM ≥ 8 kPa)\" not=\"8–12 kPa aralığı tek başına kesin fibrozis tanısı değildir; sonuç FibroScan'e yönlendirme amaçlıdır.\"","ok":true}
+{"id":"D9/R","zaman":"2026-12-17T15:21:21.342Z","beklenen":"yeni hr_af_* klasörü 0","gozlenen":"yeni hr_af_*: 0","ok":true,"onceden_var":0}

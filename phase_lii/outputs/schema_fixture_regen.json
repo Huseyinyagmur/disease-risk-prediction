@@ -1,0 +1,9 @@
+{
+ "fixture": "app\\frontend\\src\\test\\fixtures\\schema.json",
+ "identical_except": [
+  "ui",
+  "form.field_ui_tr",
+  "form.sections (metin)"
+ ],
+ "section_text_changes": []
+}

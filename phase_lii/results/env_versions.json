@@ -1,0 +1,12 @@
+{
+ "ollama_baslangic": "ollama version is 0.40.22 (istemci; sunucu /api/version 0.40.22), koşu başı 2026-12-17",
+ "ollama_bitis": "ollama version is 0.40.22",
+ "ollama_guncellendi": false,
+ "not_": "Phase LI-b raporunda 0.40.21 kayıtlı; 0.40.22 bu fazdan önce kurulmuştu, bu fazda güncelleme yapılmadı.",
+ "health_bitis": {
+  "status": "ok",
+  "af_pipeline": true,
+  "af_problems": [],
+  "assistant": true
+ }
+}

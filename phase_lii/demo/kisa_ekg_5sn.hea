@@ -1,0 +1,13 @@
+kisa_ekg_5sn 12 500 2500
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 10 34343 0 I
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 65 39869 0 II
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 55 5516 0 III
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -38 61325 0 AVR
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -23 47280 0 AVL
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 60 22755 0 AVF
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -115 42668 0 V1
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -35 5506 0 V2
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -25 51727 0 V3
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -55 9107 0 V4
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -70 60648 0 V5
+kisa_ekg_5sn.dat 16 1000.0(0)/mV 16 0 -90 9656 0 V6

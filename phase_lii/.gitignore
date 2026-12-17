@@ -1,0 +1,16 @@
+# Büyük SHA envanterleri, loglar ve test artefaktları izlenmez (özet raporda; yeniden üretilebilir)
+results/sha_start.json
+results/sha_end.json
+logs/
+results/suite_shots/
+results/playwright/playwright_artifacts/
+results/demo_playwright/artifacts/
+# Ekran görüntüleri: yalnız raporda kullanılanlar izlenir
+screenshots/*
+!screenshots/demo_03_kisa_ekg_karar_verilemez.png
+!screenshots/demo_04a_eksik_tahlil_panel.png
+!screenshots/demo_05a_analiz_secimi_osteo_secili_degil.png
+!screenshots/demo_05b_osteo_45_kapsam_disi.png
+!screenshots/demo_06a_osteo_62_kadin_notlar.png
+!screenshots/demo_06c_osteo_62_sinirliliklar_80_yas_notu.png
+!screenshots/demo_R1_karaciger_sertligi_sonuc_karti.png

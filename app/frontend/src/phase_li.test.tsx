@@ -33,13 +33,17 @@ describe('Phase LI: osteoporoz', () => {
     const n = within(card).getByTestId('model-note');
     expect(n).toHaveTextContent(note);
     expect(n.closest('details')).toBeNull();
-    expect(screen.getAllByTestId('model-note')).toHaveLength(1);
+    // Phase LII: fibrozis kartına da LSM notu eklendi; not yalnız bu iki kartta
+    expect(screen.getAllByTestId('model-note').map((x) => x.closest('[data-testid^="result-"]')?.getAttribute('data-testid')).sort())
+      .toEqual(['result-fibrosis_final', 'result-osteo_final']);
   });
 
   it('model kartında görünür', async () => {
     mockFetch();
     renderApp('models');
     expect(within(await screen.findByTestId('card-osteo_final')).getByTestId('model-note')).toHaveTextContent(note);
-    expect(screen.getAllByTestId('model-note')).toHaveLength(1);
+    // Phase LII: fibrozis model kartında da not var
+    expect(screen.getAllByTestId('model-note').map((x) => x.closest('[data-testid^="card-"]')?.getAttribute('data-testid')).sort())
+      .toEqual(['card-fibrosis_final', 'card-osteo_final']);
   });
 });

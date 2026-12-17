@@ -20,7 +20,7 @@ test.describe('@normal normal girdi', () => {
     await expect(page.locator('[data-testid^="result-dm_"]').getByTestId('target-warning')).toContainText('HbA1c');
   });
 
-  test('fibrozis: yalnız "Karaciğer fibrozisi" seçilir -> yalnız gerekli alanlar gönderilir, panel ve sonuç yalnız fibrozis', async ({ page }) => {
+  test('karaciğer sertliği (LSM): yalnız "Karaciğer sertliği" seçilir -> yalnız gerekli alanlar gönderilir, panel ve sonuç yalnız fibrozis', async ({ page }) => {
     const sent: Record<string, unknown>[] = [];
     page.on('request', (r) => {
       if (r.url().endsWith('/api/predict')) sent.push((JSON.parse(r.postData() ?? '{}') as { fields: Record<string, unknown> }).fields);
@@ -33,6 +33,9 @@ test.describe('@normal normal girdi', () => {
     await submit(page);
     await expect(page.locator('article[data-testid^="result-"]')).toHaveCount(1);
     await expect(page.getByTestId('result-fibrosis_final')).toHaveAttribute('data-status', 'OK');
+    // Phase LII: LSM terminolojisi ve 8–12 kPa notu (gerçek backend /schema'dan)
+    await expect(page.getByTestId('result-fibrosis_final').getByRole('heading', { level: 3 })).toHaveText('Karaciğer sertliği (LSM ≥ 8 kPa)');
+    await expect(page.getByTestId('result-fibrosis_final').getByTestId('model-note')).toContainText('8–12 kPa aralığı tek başına kesin fibrozis tanısı değildir');
     expect(sent).toHaveLength(1);
     expect(sent[0].fracture_hip).toBeUndefined();
     expect(sent[0].alt_ul).toBe(48);

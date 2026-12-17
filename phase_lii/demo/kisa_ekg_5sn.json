@@ -1,0 +1,15 @@
+{
+ "source": "app/frontend/public/samples/00691_hr (PTB-XL, açık PhysioNet kaydı)",
+ "samples": 2500,
+ "seconds": 5.0,
+ "channels": 12,
+ "fs": 500,
+ "gate_source_header": {
+  "first_ok": true,
+  "checksum_ok": true
+ },
+ "sha256": {
+  "kisa_ekg_5sn.hea": "43b1ced06df83d7cc27c3acdcec8b870d0631840b885c0efa75914f47eaf8275",
+  "kisa_ekg_5sn.dat": "22a400176ca48990515e56a768aae461cc40ab66e418cc7eb7e544af661a3e8a"
+ }
+}

@@ -1658,7 +1658,7 @@
   ],
   "disease_names_tr": {
    "af": "Atriyal fibrilasyon (ritim bozukluğu)",
-   "liver_fibrosis": "Karaciğer fibrozisi (sertleşme)",
+   "liver_fibrosis": "Karaciğer sertliği (LSM ≥ 8 kPa)",
    "osteoporosis": "Osteoporoz (kemik erimesi)",
    "diabetes": "Teşhis edilmemiş diyabet",
    "kidney": "Farkında olunmayan böbrek bulgusu",
@@ -1680,7 +1680,7 @@
   },
   "model_names_tr": {
    "af_S4_DEVICE": "Atriyal fibrilasyon (EKG)",
-   "fibrosis_final": "Karaciğer fibrozisi (sertleşme)",
+   "fibrosis_final": "Karaciğer sertliği (LSM ≥ 8 kPa)",
    "osteo_final": "Osteoporoz (kemik erimesi)",
    "dm_A": "Teşhis edilmemiş diyabet",
    "dm_B": "Teşhis edilmemiş diyabet (tahlilli)",
@@ -2185,9 +2185,10 @@
    }
   ],
   "text_tr_l2_source": "Phase L2: phase_l2/scripts/patch_app_config_l2.py",
-  "model_notes_source": "Phase LI (danışman isteği): sonuç ve model kartında kısa not. Sayılar: phase_xxx/results/osteo_test_results.csv (erkek satırları), phase_xxx/results/osteo_dev_summary.json (by_sex).",
+  "model_notes_source": "Phase LI (danışman isteği): sonuç ve model kartında kısa not. Sayılar: phase_xxx/results/osteo_test_results.csv (erkek satırları), phase_xxx/results/osteo_dev_summary.json (by_sex). Phase LII (danışman isteği): fibrosis_final için karaciğer sertliği (LSM ≥ 8 kPa) terminolojisi ve 8–12 kPa notu; model kimliği/registry/eşik değişmedi.",
   "model_notes_tr": {
-   "osteo_final": "Model kadın ve erkek verisiyle birlikte geliştirildi; geliştirme verisinde osteoporozu olan 566 kişinin 455'i kadındı. Erkeklerde duyarlılık düşük (zamansal testte 31 pozitifin 15'i yakalandı) ve OST skoruna üstünlük gösterilemedi."
+   "osteo_final": "Model kadın ve erkek verisiyle birlikte geliştirildi; geliştirme verisinde osteoporozu olan 566 kişinin 455'i kadındı. Erkeklerde duyarlılık düşük (zamansal testte 31 pozitifin 15'i yakalandı) ve OST skoruna üstünlük gösterilemedi.",
+   "fibrosis_final": "8–12 kPa aralığı tek başına kesin fibrozis tanısı değildir; sonuç FibroScan'e yönlendirme amaçlıdır."
   }
  },
  "form": {

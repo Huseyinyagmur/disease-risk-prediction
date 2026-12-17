@@ -964,7 +964,8 @@
    },
    {
     "re": "^EKG pipeline başarısız: kayıt 10 sn'den kısa",
-    "text": "Kayıt 10 saniyeden kısa; bu analiz en az 10 saniyelik kayıt gerektirir."
+    "text": "Kayıt 10 saniyeden kısa; bu analiz en az 10 saniyelik kayıt gerektirir.",
+    "next_step": "En az 10 saniyelik (5.000 örnek) bir 12 kanallı EKG kaydı yükleyin."
    },
    {
     "re": "^EKG pipeline başarısız: AF pipeline meşgul",

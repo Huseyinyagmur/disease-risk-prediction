@@ -31,8 +31,14 @@ export function outcomeOf(r: Pick<ModelResult, 'status' | 'decision'>): Outcome 
   return r.status === 'NOT_APPLICABLE' ? 'NOT_APPLICABLE' : 'ABSTAIN';
 }
 
-/** Yönlendirme metni (next_steps_tr): hastalığa özgü metin, yoksa varsayılan. */
-export function nextStep(schema: Schema | null, diseaseKey: string, outcome: Outcome): string {
+/** Yönlendirme metni (next_steps_tr): hastalığa özgü metin, yoksa varsayılan. Phase LIII: ABSTAIN'de gerekçe
+ * reason_rules_tr içinde next_step taşıyan bir kurala uyuyorsa (ör. kısa EKG) o metin kullanılır. */
+export function nextStep(schema: Schema | null, diseaseKey: string, outcome: Outcome, reasons: string[] = []): string {
+  if (outcome === 'ABSTAIN') {
+    for (const rule of schema?.ui?.reason_rules_tr ?? []) {
+      if (rule.next_step && reasons.some((x) => new RegExp(rule.re, 'u').test(x))) return rule.next_step;
+    }
+  }
   const ns = schema?.ui?.next_steps_tr;
   return ns?.[diseaseKey]?.[outcome] ?? ns?._default?.[outcome] ?? `${MISSING_MARK}next_steps.${outcome}⟧`;
 }

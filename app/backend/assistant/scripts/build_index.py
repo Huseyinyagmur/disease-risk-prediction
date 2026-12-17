@@ -37,6 +37,9 @@ MAX_CHARS = 1200
 # model kartlarından alınan bölümler (numara önekleri); dosya yolları/TRIPOD/etik/alt grup tabloları ve sayısal eşik (10)
 # ile kalibrasyon (11) bölümleri alınmaz (uygulama eşik değeri ve olasılık göstermez; Phase XLVIII geliştirme kararı)
 CARD_SECTIONS = ('0.', '1.', '2.', '3.', '4.', '5.', '7.', '12.', '13.', '15.', '16.')
+# Phase LIII (kullanıcı kararı): kanıt bölümüne yalnız bu modellerin ui.model_notes_tr notu eklenir (karaciğer sertliği
+# 8–12 kPa notu). Osteoporoz notu (Phase LI) KB'de daha önce yoktu; kapsam dışı bırakıldı.
+KB_MODEL_NOTES = ('fibrosis_final',)
 
 
 def sha(b):
@@ -110,6 +113,8 @@ def build_internal(out=None):
     b += ['', '## Modül grupları', ''] + [f'- {g["title"]} ({g["module_label"]}): {g["description"]}' for g in ui['analysis_groups_tr']]
     for mid, txt in ui['evidence_plain_tr'].items():
         b += ['', f'## {ui["model_names_tr"].get(mid, mid)} — kanıt düzeyi', '', f'Modül etiketi: {cfg["module_labels"].get(mid, cfg["module_labels"]["_default"])}.', txt]
+        if mid in KB_MODEL_NOTES and ui.get('model_notes_tr', {}).get(mid):
+            b += [f'Not: {ui["model_notes_tr"][mid]}']
     docs.append(('int_evidence', 'Kanıt düzeyi açıklamaları', 'app_config.json > ui.evidence_plain_tr / analysis_groups_tr', None, b))
 
     # analiz gereksinimleri

@@ -27,10 +27,11 @@ license: proje içi (MIT)
 Modül etiketi: ana modül.
 Bu model Almanya'dan bir EKG veri setinde (PTB-XL) geliştirildi ve Çin ile ABD'den farklı hastanelerin EKG verisinde ayrıca test edildi (bağımsız dış doğrulama).
 
-## Karaciğer fibrozisi (sertleşme) — kanıt düzeyi
+## Karaciğer sertliği (LSM ≥ 8 kPa) — kanıt düzeyi
 
 Modül etiketi: ana modül.
 Bu model yalnız ABD ulusal sağlık taraması (NHANES 2021–23) verisinde, eğitimde kullanılmayan kişilerde test edildi; başka ülke veya hastane verisinde henüz test edilmedi.
+Not: 8–12 kPa aralığı tek başına kesin fibrozis tanısı değildir; sonuç FibroScan'e yönlendirme amaçlıdır.
 
 ## Osteoporoz (kemik erimesi) — kanıt düzeyi
 

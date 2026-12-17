@@ -56,7 +56,7 @@ export function ResultCard({ r, info, schema, experimental, onEcg }: Props) {
 
       <div className="mb-3 border-l-4 border-indigo-600 pl-3 text-slate-900" data-testid="next-step">
         <p className="text-sm font-semibold text-indigo-900">{t(schema, 'what_to_do')}</p>
-        <p className="text-base">{nextStep(schema, r.disease_key, outcome)}</p>
+        <p className="text-base">{nextStep(schema, r.disease_key, outcome, r.reasons)}</p>
       </div>
 
       <ModelNote schema={schema} modelId={r.model_id} />

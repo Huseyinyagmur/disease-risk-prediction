@@ -1,0 +1,54 @@
+{
+ "n_start": 159359,
+ "n_end": 159500,
+ "onceki_fazlar": {
+  "degisen": [],
+  "silinen": [],
+  "yeni": []
+ },
+ "app_readme_tarama_farki": {
+  "degisen": [
+   "README.md",
+   "app/backend/assistant/assistant_config.json",
+   "app/backend/assistant/assistant_lock.json",
+   "app/backend/assistant/kb/index/chunks.jsonl",
+   "app/backend/assistant/kb/index/embeddings.f32",
+   "app/backend/assistant/kb/index/manifest.json",
+   "app/backend/assistant/kb/internal/int_about.md",
+   "app/backend/assistant/kb/internal/int_analyses.md",
+   "app/backend/assistant/kb/internal/int_evidence.md",
+   "app/backend/assistant/kb/internal/int_next_steps.md",
+   "app/backend/assistant/scripts/build_index.py",
+   "app/backend/config/app_config.json",
+   "app/backend/tests/test_phase48_assistant.py",
+   "app/frontend/src/api/types.ts",
+   "app/frontend/src/components/ResultCard.tsx",
+   "app/frontend/src/lib/ui.ts",
+   "app/frontend/src/test/fixtures/schema.json"
+  ],
+  "silinen": [],
+  "yeni": [
+   "app/frontend/src/phase_liii.test.tsx"
+  ]
+ },
+ "app_readme_git_head_fe65cc9": [
+  " M README.md",
+  " M app/backend/assistant/assistant_config.json",
+  " M app/backend/assistant/assistant_lock.json",
+  " M app/backend/assistant/kb/index/chunks.jsonl",
+  " M app/backend/assistant/kb/index/embeddings.f32",
+  " M app/backend/assistant/kb/index/manifest.json",
+  " M app/backend/assistant/kb/internal/int_about.md",
+  " M app/backend/assistant/kb/internal/int_analyses.md",
+  " M app/backend/assistant/kb/internal/int_evidence.md",
+  " M app/backend/assistant/kb/internal/int_next_steps.md",
+  " M app/backend/assistant/scripts/build_index.py",
+  " M app/backend/config/app_config.json",
+  " M app/backend/tests/test_phase48_assistant.py",
+  " M app/frontend/src/api/types.ts",
+  " M app/frontend/src/components/ResultCard.tsx",
+  " M app/frontend/src/lib/ui.ts",
+  " M app/frontend/src/test/fixtures/schema.json",
+  "?? app/frontend/src/phase_liii.test.tsx"
+ ]
+}

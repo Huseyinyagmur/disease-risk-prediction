@@ -96,6 +96,8 @@ export interface TextRule {
   text?: string;
   hide?: boolean;
   hide_if_other?: boolean;
+  /** Phase LIII: bu gerekçeyle ABSTAIN olan kartta yönlendirme metni (next_steps yerine; yalnız ABSTAIN). */
+  next_step?: string;
 }
 
 export interface Metric {

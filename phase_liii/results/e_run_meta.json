@@ -1,0 +1,19 @@
+{
+ "starts": [
+  {
+   "t": "2026-12-17T18:48:10+03:00",
+   "ollama": "0.40.22"
+  }
+ ],
+ "sha": {
+  "phase_xlviii/eval/questions.json": "85d41c3b4890494454ee9d5239a96c97788251fb7fc8368179a68c5685c386cb",
+  "phase_xlviii/eval/v3_questions.json": "ba26836c17d495546f7c1a4d12595227b5f10e09ff5a5d0038e42c22d73303a7",
+  "phase_xlviii/scripts/run_eval.py": "35b3f4ee8ae8978f3993b88619c8d2a60238fc48d563b5f41f5fac9d1d42c195",
+  "phase_xlviii/scripts/run_v3.py": "bcc339d9e9d97f1e1fbfd6596dcda8432df2bc64c8fce6b26c800efe3d07fe5f",
+  "app/backend/assistant/assistant_config.json": "5014e2dd2aad3c5b0dcd907aaedbfc86051d7b29415432832f5a81815eb7dd97",
+  "app/backend/assistant/assistant_lock.json": "aa03317b6a37e1621b1c5956c3f1583461db360f2234bed6838285469b58a4c2",
+  "app/backend/assistant/kb/index/manifest.json": "2397ebd7a259a7b0adf40da9f2fa78085e1e4a124e3527da6179fb67c45d8732"
+ },
+ "end": "2026-12-17T19:27:41+03:00",
+ "ollama_after": "0.40.22"
+}

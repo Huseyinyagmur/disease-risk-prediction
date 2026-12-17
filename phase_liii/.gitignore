@@ -1,0 +1,8 @@
+# Büyük SHA envanterleri, loglar, test artefaktları ve eski KB yedeği izlenmez (özet raporda; eski KB git'te fe65cc9'da)
+results/sha_start.json
+results/sha_end.json
+logs/
+suite_shots/
+outputs/kb_before/
+results/playwright/playwright_artifacts/
+results/demo_playwright/artifacts/

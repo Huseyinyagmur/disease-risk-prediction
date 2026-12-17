@@ -1,0 +1,83 @@
+{
+ "old_n": 475,
+ "new_n": 476,
+ "unchanged": 471,
+ "added": 5,
+ "removed": 4,
+ "unchanged_metadata_diff": 0,
+ "unchanged_embedding_max_abs_diff": 0.002023003762587905,
+ "unchanged_embedding_min_cosine": 0.9998525977134705,
+ "unchanged_bitwise_identical": 0,
+ "removed_chunks": [
+  {
+   "doc_id": "int_about",
+   "section": "Kanıta duyarlı yönlendirme",
+   "part": 0,
+   "text": "Arayüz, her modeli kanıtının gücüne ve kişinin verisine göre konumlandırır:\n- Canlı panel, girdikleriniz değiştikçe seçtiğiniz her analizin durumunu sunucudan sorar (durum terimleri yukarıdaki \"Terimler\" bölümündedir) ve eksik bilgileri ya da uygun olmama nedenini (ör. yaş aralığı, gebelik) gösterir. Birden fazla neden varsa ana satır kişiye özel nedeni gösterir, diğerleri altında Ayrıca: … olarak listelenir (ör. \"Ayrıca: Octave/ECGDeli AF çalışma ortamı yok\").\n- Kanıt düzeyleri ayrı tutulur: iç test, zamansal doğrulama ve bağımsız dış doğrulama ayrı rozet ve tablolarda gösterilir; çapraz doğrulama sonuçları kanıt olarak gösterilmez.\n- Modül etiketi: AF ve karaciğer fibrozisi \"ana modül\", osteoporoz \"araştırma modülü\", diğerleri \"deneysel\"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.\n- Hedefi tanımlayan girdi uyarısı: hastalığı tanımlayan değer (ör. HbA1c, ölçülen yüksek tansiyon, hemoglobin, kreatinin) girilmişse model yerine doğrudan klinik eşik kullanılması gerektiği belirtilir.\n- Laboratuvarlı / laboratuvarsız modeller: diyabet ve böbrekte laboratuvar değerleri tamsa laboratuvarlı model, değilse form modeli kullanılır; hangisinin kullanıldığı kartta yazar."
+  },
+  {
+   "doc_id": "int_analyses",
+   "section": "Karaciğer fibrozisi (sertleşme)",
+   "part": 0,
+   "text": "Karaciğer enzimleri, trombosit ve şeker tahlilleri gerekir."
+  },
+  {
+   "doc_id": "int_evidence",
+   "section": "Karaciğer fibrozisi (sertleşme) — kanıt düzeyi",
+   "part": 0,
+   "text": "Modül etiketi: ana modül.\nBu model yalnız ABD ulusal sağlık taraması (NHANES 2021–23) verisinde, eğitimde kullanılmayan kişilerde test edildi; başka ülke veya hastane verisinde henüz test edilmedi."
+  },
+  {
+   "doc_id": "int_next_steps",
+   "section": "Karaciğer fibrozisi (sertleşme) — eşik üstü",
+   "part": 0,
+   "text": "Karaciğer fibrozisi (sertleşme) analizinde, eşik üstü sonuçta: Karaciğer elastografisi (FibroScan) için hekiminize danışın."
+  }
+ ],
+ "added_chunks": [
+  {
+   "doc_id": "int_about",
+   "section": "Kanıta duyarlı yönlendirme",
+   "part": 0,
+   "text": "Arayüz, her modeli kanıtının gücüne ve kişinin verisine göre konumlandırır:\n- Canlı panel, girdikleriniz değiştikçe seçtiğiniz her analizin durumunu sunucudan sorar (durum terimleri yukarıdaki \"Terimler\" bölümündedir) ve eksik bilgileri ya da uygun olmama nedenini (ör. yaş aralığı, gebelik) gösterir. Birden fazla neden varsa ana satır kişiye özel nedeni gösterir, diğerleri altında Ayrıca: … olarak listelenir (ör. \"Ayrıca: Octave/ECGDeli AF çalışma ortamı yok\").\n- Kanıt düzeyleri ayrı tutulur: iç test, zamansal doğrulama ve bağımsız dış doğrulama ayrı rozet ve tablolarda gösterilir; çapraz doğrulama sonuçları kanıt olarak gösterilmez.\n- Modül etiketi: AF ve karaciğer sertliği (LSM ≥ 8 kPa) \"ana modül\", osteoporoz \"araştırma modülü\", diğerleri \"deneysel\"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.\n- Hedefi tanımlayan girdi uyarısı: hastalığı tanımlayan değer (ör. HbA1c, ölçülen yüksek tansiyon, hemoglobin, kreatinin) girilmişse model yerine doğrudan klinik eşik kullanılması gerektiği belirtilir."
+  },
+  {
+   "doc_id": "int_about",
+   "section": "Kanıta duyarlı yönlendirme",
+   "part": 1,
+   "text": "- Laboratuvarlı / laboratuvarsız modeller: diyabet ve böbrekte laboratuvar değerleri tamsa laboratuvarlı model, değilse form modeli kullanılır; hangisinin kullanıldığı kartta yazar."
+  },
+  {
+   "doc_id": "int_analyses",
+   "section": "Karaciğer sertliği (LSM ≥ 8 kPa)",
+   "part": 0,
+   "text": "Karaciğer enzimleri, trombosit ve şeker tahlilleri gerekir."
+  },
+  {
+   "doc_id": "int_evidence",
+   "section": "Karaciğer sertliği (LSM ≥ 8 kPa) — kanıt düzeyi",
+   "part": 0,
+   "text": "Modül etiketi: ana modül.\nBu model yalnız ABD ulusal sağlık taraması (NHANES 2021–23) verisinde, eğitimde kullanılmayan kişilerde test edildi; başka ülke veya hastane verisinde henüz test edilmedi.\nNot: 8–12 kPa aralığı tek başına kesin fibrozis tanısı değildir; sonuç FibroScan'e yönlendirme amaçlıdır."
+  },
+  {
+   "doc_id": "int_next_steps",
+   "section": "Karaciğer sertliği (LSM ≥ 8 kPa) — eşik üstü",
+   "part": 0,
+   "text": "Karaciğer sertliği (LSM ≥ 8 kPa) analizinde, eşik üstü sonuçta: Karaciğer elastografisi (FibroScan) için hekiminize danışın."
+  }
+ ],
+ "sha256": {
+  "chunks.jsonl": {
+   "old": "3a914aa63dd7cb218714fc9f000669078748d48998448fa21d2f92769edbba0f",
+   "new": "ccfdb9bb6c87332c195c664f52d1d1228b6f98ca2b1f909cf560ea6934eebd7a"
+  },
+  "embeddings.f32": {
+   "old": "b19737f7cd607fae41ebbe7dab7d01f1fb310c05a5326fa1b646a9333cbd76fc",
+   "new": "f6604ac5f7c5f95cfa07bee6e047f3eb24e1eed48af443b2b9b15d5be5f3e1f4"
+  },
+  "manifest.json": {
+   "old": "19ef65c292753d835f428f2afddc35e92394b1c53e45e3795ab3a792bc0e2c62",
+   "new": "6df2a408f51c40170f07df52d0c8f8188d3ac9800f1b7eb4307fe9ac44456979"
+  }
+ }
+}

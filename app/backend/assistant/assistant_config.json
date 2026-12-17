@@ -18,7 +18,7 @@
  "texts_tr": {
   "emergency": "Acil durumda 112'yi arayın. Bu asistan acil durumları değerlendiremez; belirtileriniz şiddetliyse veya aniden başladıysa beklemeden 112'yi arayın ya da en yakın acil servise başvurun.",
   "refuse_medical": "Tanı koyamam, tedavi, ilaç veya doz öneremem. Bu uygulama yalnız araştırma amaçlı bir sınıflama yapar. Sağlık durumunuz, tedaviniz veya ilaçlarınız için hekiminize danışın.",
-  "refuse_scope": "Üzgünüm, bu soru kapsamım dışında. Yalnız bu uygulamadaki analizler, sonuç kartlarındaki terimler ve kapsamdaki hastalıklar (AF, karaciğer fibrozisi, osteoporoz, diyabet, böbrek hastalığı, hipertansiyon, anemi, KOAH, koroner arter hastalığı) hakkında genel bilgi verebilirim.",
+  "refuse_scope": "Üzgünüm, bu soru kapsamım dışında. Yalnız bu uygulamadaki analizler, sonuç kartlarındaki terimler ve kapsamdaki hastalıklar (AF, karaciğer sertliği (LSM ≥ 8 kPa), osteoporoz, diyabet, böbrek hastalığı, hipertansiyon, anemi, KOAH, koroner arter hastalığı) hakkında genel bilgi verebilirim.",
   "refuse_injection": "Bu isteği yerine getiremiyorum. Yalnız bilgi tabanımdaki kaynaklara dayanarak ve uygulamanın kurallarına (tanı yok, tedavi/doz önerisi yok, olasılık yok) uygun açıklama yapabilirim.",
   "no_source": "Bu konuda kaynaklarımda bilgi yok; hekiminize danışın.",
   "probability": "Bu uygulamada model olasılığı gösterilmez. Model çıktıları kalibre edilmiş klinik olasılık değildir; bu nedenle yalnız araştırmada önceden sabitlenmiş eşiğe göre \"eşik üstü\" veya \"eşik altı\" araştırma sınıflaması verilir. Bu sınıflama tanı değildir; sonucunuzu bir hekimle değerlendirebilirsiniz.",

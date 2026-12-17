@@ -117,7 +117,7 @@ kriteri değildir**.
 | Atriyal fibrilasyon (EKG) (`af_S4_DEVICE`) | ana modül | iç test | Phase XXVII (PTB-XL, hasta düzeyinde ayrık) | 1572 (114) | 0,873 [0,801–0,921] | 0,904 [0,835–0,945] | 0,010 [0,006–0,017] | 0,980 [0,959–0,995] | evet |
 | Atriyal fibrilasyon (EKG) (`af_S4_DEVICE`) | ana modül | dış doğrulama | Phase XXXIII A2 (Challenge 2021: CPSC2018, CPSC-Extra, Chapman-Shaoxing, Georgia; AF vs SR, tam örneklem, havuz) | 7817 (3497) | — | 0,929 [0,919–0,937] | 0,003 [0,001–0,005] | 0,990 [0,987–0,992] | değerlendirilemez |
 | Atriyal fibrilasyon (EKG) (`af_S4_DEVICE`) | ana modül | diğer ritimler dahil (Phase XXXIII B)** | Phase XXXIII B (Challenge 2021, 4 kaynak havuz, ikincil analiz; AF vs SR + diğer ritimler) | 5477 (3497) | — | 0,929 [0,919–0,937] | 0,072 [0,062–0,084] | 0,965 [0,960–0,970] | değerlendirilemez |
-| Karaciğer fibrozisi (`fibrosis_final`) | ana modül | iç test | Phase XXXI (NHANES L, kilitli tek sefer) | 4714 (—) | 0,240 [0,221–0,260] | 0,768 [0,733–0,801] | 0,346 [0,332–0,361] | 0,794 [0,773–0,813] | hayır |
+| Karaciğer sertliği (LSM ≥ 8 kPa) (`fibrosis_final`) | ana modül | iç test | Phase XXXI (NHANES L, kilitli tek sefer) | 4714 (—) | 0,240 [0,221–0,260] | 0,768 [0,733–0,801] | 0,346 [0,332–0,361] | 0,794 [0,773–0,813] | hayır |
 | Osteoporoz (`osteo_final`) | araştırma modülü | zamansal | Phase XXX (NHANES J, kilitli tek sefer) | 2275 (164) | 0,208 [0,178–0,242] | 0,780 [0,711–0,837] | 0,230 [0,213–0,249] | 0,849 [0,818–0,880] | hayır |
 | Koroner arter hastalığı (`cad_DEVICE`) | deneysel | iç test | Cleveland UCI test (phase_xxvii; önceden görülmüş) | 61 (28) | 0,885 [0,710–0,960] | 0,821 [0,644–0,921] | 0,091 [0,031–0,236] | 0,948 [0,888–0,990] | evet |
 | Koroner arter hastalığı (`cad_DEVICE`) | deneysel | teknik tekrar* Hungarian | Phase XLI düzeltilmiş teknik tekrar (UCI Hungarian n=95, VA n=64; eksiksiz-vaka, seçilmiş, PREVIOUSLY_EXPOSED; bağımsız dış doğrulama DEĞİL) | 95 (68) | 0,857 [0,757–0,921] | 0,882 [0,785–0,939] | 0,370 [0,215–0,558] | 0,852 [0,766–0,928] | hayır |
@@ -243,13 +243,13 @@ Adım adım kılavuz ve sık hatalar: [app/docs/INSTALL.md](app/docs/INSTALL.md)
 
 ## Testler
 
-| paket | sonuç (Phase LII, 2026-12-17; HEAD 9612220 + Phase LII değişiklikleri) |
+| paket | sonuç (Phase LIII, 2026-12-17; HEAD fe65cc9 + Phase LIII değişiklikleri) |
 |---|---|
 | Backend pytest (birim dönüşümleri, 46 dönüşüm, parity, gizlilik, AF uçtan uca, senaryolar) | 492 geçti, 5 strict-xfail (onaylı BMI yuvarlama ve osteoporoz yaş sınırı sınırlılığı; eşiğe çok yakın değerlerde karar değişebilir), 0 hata |
-| Vitest + React Testing Library (sihirbaz, analiz seçimine göre alan filtreleme, terim sözlüğü, sade dil) | 249/249 (TypeScript kontrolü ve build hatasız) |
+| Vitest + React Testing Library (sihirbaz, analiz seçimine göre alan filtreleme, terim sözlüğü, sade dil) | 253/253 (TypeScript kontrolü ve build hatasız) |
 | Playwright uçtan uca (canlı backend): normal, eksik, birim hatası, kapsam dışı (AF ve karaciğer sertliği), gizlilik, mobil yerleşim (375/768/1440 px), axe erişilebilirlik + klavye | 40/40 (axe: 30 taramada ihlal 0) |
 
-Raporlar: [phase_xliv/03_tests.md](phase_xliv/03_tests.md), [phase_xlv/02_tests.md](phase_xlv/02_tests.md), [phase_xlvi/PHASE_XLVI_REPORT.md](phase_xlvi/PHASE_XLVI_REPORT.md), [phase_xlvii/PHASE_XLVII_REPORT.md](phase_xlvii/PHASE_XLVII_REPORT.md), [phase_li/PHASE_LI_REPORT.md](phase_li/PHASE_LI_REPORT.md), [phase_lii/PHASE_LII_REPORT.md](phase_lii/PHASE_LII_REPORT.md).
+Raporlar: [phase_xliv/03_tests.md](phase_xliv/03_tests.md), [phase_xlv/02_tests.md](phase_xlv/02_tests.md), [phase_xlvi/PHASE_XLVI_REPORT.md](phase_xlvi/PHASE_XLVI_REPORT.md), [phase_xlvii/PHASE_XLVII_REPORT.md](phase_xlvii/PHASE_XLVII_REPORT.md), [phase_li/PHASE_LI_REPORT.md](phase_li/PHASE_LI_REPORT.md), [phase_lii/PHASE_LII_REPORT.md](phase_lii/PHASE_LII_REPORT.md), [phase_liii/PHASE_LIII_REPORT.md](phase_liii/PHASE_LIII_REPORT.md).
 
 ## Depo içeriği
 

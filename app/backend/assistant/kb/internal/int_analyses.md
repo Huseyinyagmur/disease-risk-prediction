@@ -13,7 +13,7 @@ license: proje içi (MIT)
 
 EKG kaydı gerekir; kayıt "EKG ile AF" sayfasında yüklenir. Bu formda yalnız yaş ve cinsiyet sorulur.
 
-## Karaciğer fibrozisi (sertleşme)
+## Karaciğer sertliği (LSM ≥ 8 kPa)
 
 Karaciğer enzimleri, trombosit ve şeker tahlilleri gerekir.
 

@@ -20,7 +20,7 @@ license: proje içi (MIT)
 Arayüz, her modeli kanıtının gücüne ve kişinin verisine göre konumlandırır:
 - Canlı panel, girdikleriniz değiştikçe seçtiğiniz her analizin durumunu sunucudan sorar (durum terimleri yukarıdaki "Terimler" bölümündedir) ve eksik bilgileri ya da uygun olmama nedenini (ör. yaş aralığı, gebelik) gösterir. Birden fazla neden varsa ana satır kişiye özel nedeni gösterir, diğerleri altında Ayrıca: … olarak listelenir (ör. "Ayrıca: Octave/ECGDeli AF çalışma ortamı yok").
 - Kanıt düzeyleri ayrı tutulur: iç test, zamansal doğrulama ve bağımsız dış doğrulama ayrı rozet ve tablolarda gösterilir; çapraz doğrulama sonuçları kanıt olarak gösterilmez.
-- Modül etiketi: AF ve karaciğer fibrozisi "ana modül", osteoporoz "araştırma modülü", diğerleri "deneysel"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.
+- Modül etiketi: AF ve karaciğer sertliği (LSM ≥ 8 kPa) "ana modül", osteoporoz "araştırma modülü", diğerleri "deneysel"dir; deneysel sonuçlar ayrı bölümde, gri tonda gösterilir.
 - Hedefi tanımlayan girdi uyarısı: hastalığı tanımlayan değer (ör. HbA1c, ölçülen yüksek tansiyon, hemoglobin, kreatinin) girilmişse model yerine doğrudan klinik eşik kullanılması gerektiği belirtilir.
 - Laboratuvarlı / laboratuvarsız modeller: diyabet ve böbrekte laboratuvar değerleri tamsa laboratuvarlı model, değilse form modeli kullanılır; hangisinin kullanıldığı kartta yazar.
 ## Veri kaynakları (model başına, registry'den)

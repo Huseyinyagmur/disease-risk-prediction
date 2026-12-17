@@ -1,0 +1,38 @@
+{
+ "n_chunks": 476,
+ "reused": 471,
+ "embedded": 5,
+ "embedded_chunks": [
+  {
+   "chunk_id": "int_about#0001",
+   "section": "Kanıta duyarlı yönlendirme",
+   "part": 0
+  },
+  {
+   "chunk_id": "int_about#0002",
+   "section": "Kanıta duyarlı yönlendirme",
+   "part": 1
+  },
+  {
+   "chunk_id": "int_analyses#0008",
+   "section": "Karaciğer sertliği (LSM ≥ 8 kPa)",
+   "part": 0
+  },
+  {
+   "chunk_id": "int_evidence#0020",
+   "section": "Karaciğer sertliği (LSM ≥ 8 kPa) — kanıt düzeyi",
+   "part": 0
+  },
+  {
+   "chunk_id": "int_next_steps#0047",
+   "section": "Karaciğer sertliği (LSM ≥ 8 kPa) — eşik üstü",
+   "part": 0
+  }
+ ],
+ "manifest_sha256": "2397ebd7a259a7b0adf40da9f2fa78085e1e4a124e3527da6179fb67c45d8732",
+ "files": {
+  "chunks.jsonl": "ccfdb9bb6c87332c195c664f52d1d1228b6f98ca2b1f909cf560ea6934eebd7a",
+  "embeddings.f32": "2035d2c40d38af7ac8bf813834879bae3fa19758ea810d850d8e95771d93205c",
+  "../sources.json": "ddb5f61c91741c9c330ff471729514569cf9c3a36bcc9d8fbaf299675007875b"
+ }
+}

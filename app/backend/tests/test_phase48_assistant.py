@@ -372,13 +372,6 @@ def test_internal_kb_docs_up_to_date(tmp_path):
     m.build_internal(tmp_path)
     cur = {p.name: p.read_bytes() for p in (ASSIST_DIR / 'kb' / 'internal').glob('*.md')}
     new = {p.name: p.read_bytes() for p in tmp_path.glob('*.md')}
-    # Phase LII: arayüzde fibrosis_final adı "Karaciğer sertliği (LSM ≥ 8 kPa)" oldu; asistanın KB'si kilitli olduğu için
-    # yeniden üretilmedi. Yalnız bu belgelenmiş ad eşlemesi geri çevrilir; başka her fark testi düşürür.
-    kb_locked_names = [('karaciğer sertliği (LSM ≥ 8 kPa) "ana modül"'.encode(), 'karaciğer fibrozisi "ana modül"'.encode()),
-                       ('Karaciğer sertliği (LSM ≥ 8 kPa)'.encode(), 'Karaciğer fibrozisi (sertleşme)'.encode())]
-    for k in new:
-        for a, b in kb_locked_names:
-            new[k] = new[k].replace(a, b)
     assert set(cur) == set(new)
     assert [k for k in cur if cur[k] != new[k]] == []
 

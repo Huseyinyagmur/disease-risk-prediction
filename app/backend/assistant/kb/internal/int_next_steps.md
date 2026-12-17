@@ -27,9 +27,9 @@ Tüm analizlerde, sonuç üretilmediğinde: Eksik veya belirsiz bilgi nedeniyle 
 
 Tüm analizlerde, analiz uygun olmadığında: Bu analiz sizin durumunuz için geliştirilmedi; sağlığınızla ilgili sorularınız için hekiminize danışın.
 
-## Karaciğer fibrozisi (sertleşme) — eşik üstü
+## Karaciğer sertliği (LSM ≥ 8 kPa) — eşik üstü
 
-Karaciğer fibrozisi (sertleşme) analizinde, eşik üstü sonuçta: Karaciğer elastografisi (FibroScan) için hekiminize danışın.
+Karaciğer sertliği (LSM ≥ 8 kPa) analizinde, eşik üstü sonuçta: Karaciğer elastografisi (FibroScan) için hekiminize danışın.
 
 ## Atriyal fibrilasyon (ritim bozukluğu) — eşik üstü
 

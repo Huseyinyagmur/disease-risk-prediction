@@ -24,11 +24,15 @@
   "num_predict": 512
  },
  "kb_index": {
-  "manifest_sha256": "19ef65c292753d835f428f2afddc35e92394b1c53e45e3795ab3a792bc0e2c62",
-  "version": "v2",
+  "manifest_sha256": "2397ebd7a259a7b0adf40da9f2fa78085e1e4a124e3527da6179fb67c45d8732",
+  "version": "v3",
   "previous_manifest_sha256": "52ba2471ba5b59bb0a19988f4085e4cf4cc165aee6dcd71d3fbc982966c58b7b",
   "v2_reason": "Phase L (2026-11-28): \"Eşik üstü ne demek?\" yanıtında eşik altı ifadesi (\"dışlamaz\") eşik üstüne bağlanıyordu. Kök neden: sözlükte eşik üstü/altı tek parça ve \"Ne yapmalıyım?\" parçaları tüm durumları bir arada içeriyordu (phase_l/results/asst_probe_before.json). Düzeltme: iç belgelerde durum başına ayrı bölüm/parça; sohbet modeli, gömme modeli ve seçenekler DEĞİŞMEDİ. Aynı makinede iki kez üretildi, manifest SHA aynı.",
-  "v2_locked_utc": "2026-11-28"
+  "v2_locked_utc": "2026-11-28",
+  "v2_manifest_sha256": "19ef65c292753d835f428f2afddc35e92394b1c53e45e3795ab3a792bc0e2c62",
+  "v3_reason": "Phase LIII (2026-12-17, kullanıcı kararı): yalnız arayüz ad değişikliği \"Karaciğer fibrozisi (sertleşme)\" -> \"Karaciğer sertliği (LSM ≥ 8 kPa)\" ve 8–12 kPa notu. 4 iç belge değişti; 5 parça yeniden gömüldü (int_about bölümü 1.200 karakteri aşıp 2 parçaya bölündü). Metni değişmeyen 471 parçanın vektörü v2 indeksten bayt düzeyinde korundu (phase_liii/scripts/a_build_kb_minimal.py). Sohbet/gömme modeli ve seçenekler DEĞİŞMEDİ. İki kez üretildi, manifest SHA aynı.",
+  "v3_locked_utc": "2026-12-17",
+  "v3_embed_ollama_version": "0.40.22 (yalnız yeni 5 parça)"
  },
  "change_policy": "Model, digest, seçenek veya indeks değişirse v2 olarak gerekçesiyle yeniden kilitlenir; test seti sonucuna bakılarak değiştirilmez."
 }
